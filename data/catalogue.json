@@ -1,0 +1,115 @@
+{
+  "repo": "Awesome-AI-for-Scientific-Evaluation",
+  "title": "Awesome AI for Scientific Evaluation",
+  "tagline_en": "A curated collection of research on AI for understanding, measuring and evaluating scientific contributions.",
+  "tagline_zh": "汇集 AI 理解、测量与评价科学贡献的文献和资源。",
+  "intro_en": [
+    "Scientific evaluation asks what a study contributes, how its claims are supported and how it relates to earlier work. AI offers new ways to analyse scientific texts, assist peer review and develop measures of research quality and contribution.",
+    "This repository collects studies, datasets and tools for these tasks, covering quality and impact, novelty and originality, scientific evidence, peer review, and the reliability of AI-based assessment."
+  ],
+  "intro_zh": [
+    "科学评价关注一项研究带来了什么新知识、结论是否有充分证据，以及它与已有工作有何联系。AI 为理解论文内容、辅助同行评审和测量科学贡献提供了新的方法。",
+    "本仓库收录 AI 理解、测量与评价科学贡献的相关文献和资源，涵盖研究质量与影响、新颖性与原创性、科学论断与证据、同行评审，以及评价的可靠性与偏见。"
+  ],
+  "related": [
+    {
+      "title": "Awesome AI Metascience",
+      "url": "https://github.com/jennygogogo/Awesome-AI-Metascience",
+      "description_en": "Papers, methods and resources across AI and metascience.",
+      "description_zh": "AI × 科学学领域的文献、方法与资源。"
+    },
+    {
+      "title": "Awesome AI Impact on Science",
+      "url": "https://github.com/jennygogogo/Awesome-AI-Impact-on-Science",
+      "description_en": "How AI changes scientific work, knowledge and institutions.",
+      "description_zh": "AI 如何改变科研活动、知识生产与科学制度。"
+    }
+  ],
+  "sections": [
+    {
+      "key": "quality",
+      "en": "Research quality, impact and replicability",
+      "zh": "研究质量、影响与可复现性",
+      "intro_en": "AI-based assessment of research quality, citation and societal impact, and the replicability and reproducibility of findings.",
+      "intro_zh": "AI 对研究质量、引文影响、社会影响与研究结果可复现性的评价。"
+    },
+    {
+      "key": "novelty",
+      "en": "Novelty, originality and scientific contribution",
+      "zh": "新颖性、原创性与科学贡献",
+      "intro_en": "Methods for measuring semantic and combinatorial novelty, and for judging how research differs from prior work.",
+      "intro_zh": "测量语义新颖性与知识组合新颖性，以及判断一项研究相对已有工作有何新意的方法。"
+    },
+    {
+      "key": "peer-review",
+      "en": "Peer review and scientific feedback",
+      "zh": "同行评审与科研反馈",
+      "intro_en": "Systems for reviewing manuscripts and giving feedback, including studies of their use by researchers and reviewers.",
+      "intro_zh": "论文评审与科研反馈系统，以及研究者和审稿人使用这些系统的实际效果。"
+    },
+    {
+      "key": "evidence",
+      "en": "Scientific claims, evidence and citation context",
+      "zh": "科学论断、证据与引文语境",
+      "intro_en": "Identifying scientific claims, checking their evidence, detecting errors and interpreting how later work cites them.",
+      "intro_zh": "识别科学论断、核对证据、发现错误，并理解后续研究如何引用和使用已有工作。"
+    },
+    {
+      "key": "reliability",
+      "en": "Bias, reliability and robustness",
+      "zh": "偏见、可靠性与稳健性",
+      "intro_en": "How assessments change with prompts, models, writing style, author information and evaluation settings.",
+      "intro_zh": "提示、模型、写作风格、作者信息与评价设置如何影响 AI 的判断。"
+    },
+    {
+      "key": "benchmarks",
+      "en": "Evaluation datasets and benchmarks",
+      "zh": "评价数据集与评测基准",
+      "intro_en": "Resources for studying peer review and testing AI-based assessment against specified reference labels.",
+      "intro_zh": "用于研究同行评审，以及将 AI 评价与特定参照标签进行比较的数据集和基准。"
+    },
+    {
+      "key": "foundations",
+      "en": "Foundations of research evaluation",
+      "zh": "科研评价基础",
+      "intro_en": "Background on novelty, disruption, citation context and the use of research indicators. These works help define the concepts and measures used in AI-based evaluation.",
+      "intro_zh": "关于新颖性、颠覆性、引文语境与科研指标的基础研究，为 AI 科学评价提供概念和测量依据。"
+    }
+  ],
+  "reading_guide": [
+    {
+      "title": "Can ChatGPT evaluate research quality?",
+      "en": "Evaluating research quality",
+      "zh": "从研究质量评价开始"
+    },
+    {
+      "title": "Can Large Language Models Provide Useful Feedback on Research Papers? A Large-Scale Empirical Analysis",
+      "en": "Giving useful scientific feedback",
+      "zh": "了解 AI 科研反馈的效果"
+    },
+    {
+      "title": "NovBench: Evaluating Large Language Models on Academic Paper Novelty Assessment",
+      "en": "Assessing novelty",
+      "zh": "理解新颖性评价的任务与参照"
+    },
+    {
+      "title": "Fact or Fiction: Verifying Scientific Claims",
+      "en": "Connecting claims to evidence",
+      "zh": "把科学论断与证据联系起来"
+    },
+    {
+      "title": "Old Ideas, Novel Problems: The Instability of LLM-Based Novelty Evaluation",
+      "en": "Examining unstable judgments",
+      "zh": "检验评价结果是否稳定"
+    },
+    {
+      "title": "Bibliometrics: The Leiden Manifesto for research metrics",
+      "en": "Understanding research indicators",
+      "zh": "理解科研指标的使用原则"
+    }
+  ],
+  "resources_intro_en": "Datasets, benchmarks and tools for analysing manuscripts, scientific claims, peer reviews and research contributions.",
+  "resources_intro_zh": "用于分析论文、科学论断、评审意见与科学贡献的数据集、评测基准和工具。",
+  "scope_en": "The collection covers AI methods and empirical studies for understanding scientific content and assessing research contributions, with selected foundations of research measurement. The collection distinguishes research quality, novelty, disruption and citation impact. Published versions are preferred when available.",
+  "scope_zh": "收录 AI 理解科学内容、测量和评价科学贡献的方法与实证研究，并选列科研测量的基础文献。区分研究质量、新颖性、颠覆性与引用影响等评价目标。同一研究优先链接正式发表版本。"
+}

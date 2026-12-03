@@ -1,0 +1,213 @@
+{
+  "schema_version": 1,
+  "updated": "2026-12-03",
+  "resources": [
+    {
+      "name": "OpenReview",
+      "group": "data",
+      "url": "https://openreview.net/",
+      "docs_url": "https://docs.openreview.net/",
+      "description_en": "Studying submissions, reviews and discussions where a venue makes them public; availability differs across venues.",
+      "description_zh": "研究各会议公开的投稿、评审与讨论；不同会议的开放范围有所不同。",
+      "verified_on": "2026-12-02",
+      "source_urls": [
+        "https://openreview.net/",
+        "https://docs.openreview.net/"
+      ]
+    },
+    {
+      "name": "Semantic Scholar / S2ORC",
+      "group": "data",
+      "url": "https://github.com/allenai/s2orc",
+      "docs_url": "https://api.semanticscholar.org/api-docs/datasets",
+      "description_en": "Scholarly metadata, citation links and structured full text for retrieval and paper analysis.",
+      "description_zh": "提供学术元数据、引文联系和结构化全文，支持检索与论文分析。",
+      "verified_on": "2026-12-02",
+      "source_urls": [
+        "https://aclanthology.org/2020.acl-main.447/",
+        "https://api.semanticscholar.org/api-docs/datasets",
+        "https://github.com/allenai/s2orc"
+      ]
+    },
+    {
+      "name": "PeerRead",
+      "group": "benchmarks",
+      "url": "https://github.com/allenai/PeerRead",
+      "docs_url": "https://aclanthology.org/N18-1149/",
+      "description_en": "Paper drafts, reviews and decisions for computational studies of peer review.",
+      "description_zh": "提供论文初稿、评审意见与录用决定，支持同行评审研究。",
+      "verified_on": "2026-12-02",
+      "source_urls": [
+        "https://aclanthology.org/N18-1149/",
+        "https://github.com/allenai/PeerRead"
+      ]
+    },
+    {
+      "name": "NLPeer",
+      "group": "benchmarks",
+      "url": "https://github.com/UKPLab/nlpeer",
+      "docs_url": "https://aclanthology.org/2023.acl-long.277/",
+      "description_en": "Structured papers, reviews and annotations across publication venues, with releases covering NLP and additional research domains.",
+      "description_zh": "整合不同发表渠道的结构化论文、评审和标注，数据版本涵盖 NLP 及其他研究领域。",
+      "verified_on": "2026-12-02",
+      "source_urls": [
+        "https://aclanthology.org/2023.acl-long.277/",
+        "https://github.com/UKPLab/nlpeer"
+      ],
+      "verification_note": "Official repository links NLPEERv1 and NLPEERv2; downloads use the TU Darmstadt repository and may require a request. The catalogue does not promise anonymous one-click access."
+    },
+    {
+      "name": "NovBench",
+      "group": "benchmarks",
+      "url": "https://github.com/njust-winchy/llm4novelty",
+      "docs_url": "https://aclanthology.org/2026.findings-acl.1607/",
+      "description_en": "Evaluating the quality of novelty assessments against expert review evidence.",
+      "description_zh": "参照专家评审证据，评价模型生成的新颖性意见。",
+      "verified_on": "2026-12-02",
+      "source_urls": [
+        "https://aclanthology.org/2026.findings-acl.1607/",
+        "https://github.com/njust-winchy/llm4novelty"
+      ]
+    },
+    {
+      "name": "RINoBench",
+      "group": "benchmarks",
+      "url": "https://github.com/TimSchopf/RINoBench",
+      "docs_url": "https://aclanthology.org/2026.lrec-1.370/",
+      "description_en": "Expert judgments of research ideas for testing novelty scores and explanations.",
+      "description_zh": "提供研究想法的专家判断，用于测试新颖性评分与解释。",
+      "verified_on": "2026-12-02",
+      "source_urls": [
+        "https://aclanthology.org/2026.lrec-1.370/",
+        "https://arxiv.org/abs/2603.10303",
+        "https://github.com/TimSchopf/RINoBench"
+      ]
+    },
+    {
+      "name": "SciTaste-Bench",
+      "group": "benchmarks",
+      "url": "https://huggingface.co/datasets/skylenage/SciTaste-benchmark",
+      "docs_url": "https://arxiv.org/abs/2610.28653",
+      "description_en": "Research-value judgments assessed against a composite of bibliometric proxy measures.",
+      "description_zh": "参照科学计量代理指标构成的综合标签，检验模型的研究价值判断。",
+      "verified_on": "2026-12-02",
+      "source_urls": [
+        "https://arxiv.org/abs/2610.28653",
+        "https://arxiv.org/html/2610.28653v1",
+        "https://huggingface.co/datasets/skylenage/SciTaste-benchmark"
+      ],
+      "verification_note": "Primary arXiv paper checked. The Hugging Face landing page was not accessible to this web tool; retain the authors' published dataset link but do not claim file-level verification."
+    },
+    {
+      "name": "SciFact",
+      "group": "benchmarks",
+      "url": "https://github.com/allenai/scifact",
+      "docs_url": "https://aclanthology.org/2020.emnlp-main.609/",
+      "description_en": "Expert-written scientific claims paired with abstracts, evidence labels and supporting rationales.",
+      "description_zh": "将专家撰写的科学论断与论文摘要、证据标签及判断依据配对。",
+      "verified_on": "2026-12-02",
+      "source_urls": [
+        "https://aclanthology.org/2020.emnlp-main.609/",
+        "https://github.com/allenai/scifact"
+      ],
+      "verification_note": "Official project documentation and linked paper checked; data and code were not downloaded or executed."
+    },
+    {
+      "name": "SciCite",
+      "group": "benchmarks",
+      "url": "https://github.com/allenai/scicite",
+      "docs_url": "https://aclanthology.org/N19-1361/",
+      "description_en": "Classifying citation statements as background, method use or results comparison.",
+      "description_zh": "识别引文在提供背景、使用方法或比较结果中的作用。",
+      "verified_on": "2026-12-02",
+      "source_urls": [
+        "https://aclanthology.org/N19-1361/",
+        "https://github.com/allenai/scicite"
+      ]
+    },
+    {
+      "name": "ClaimFlow",
+      "group": "benchmarks",
+      "url": "https://github.com/UKPLab/emnlp2026-claim-flow",
+      "docs_url": "https://aclanthology.org/2026.emnlp-main.67/",
+      "description_en": "Annotated claims and relations across NLP papers for studying how later work supports, extends, qualifies or refutes a claim.",
+      "description_zh": "标注 NLP 论文中的科学论断及跨论文关系，用于研究后续工作如何支持、扩展、限定或反驳已有论断。",
+      "verified_on": "2026-12-02",
+      "source_urls": [
+        "https://aclanthology.org/2026.emnlp-main.67/",
+        "https://github.com/UKPLab/emnlp2026-claim-flow"
+      ],
+      "verification_note": "Official repository is marked under active development. README description states the research purpose, without claiming a stable packaged download or a tested release."
+    },
+    {
+      "name": "Novelty Judge Bench",
+      "group": "benchmarks",
+      "url": "https://github.com/allenai/novelty-eval",
+      "docs_url": "https://arxiv.org/abs/2610.02022",
+      "description_en": "Research ideas with reviewer-derived novelty labels and a separate, weakly labelled set of generated ideas for testing judgment stability.",
+      "description_zh": "提供带评审新颖性标签的研究想法，以及带弱标签的生成想法，用于检验新颖性判断的稳定性。",
+      "verified_on": "2026-12-02",
+      "source_urls": [
+        "https://github.com/allenai/novelty-eval",
+        "https://arxiv.org/abs/2610.02022",
+        "https://huggingface.co/datasets/allenai/novelty-judge-bench"
+      ],
+      "verification_note": "Official repository and arXiv abstract checked. Reference labels are mined from unanimous reviewer judgments at novelty extremes rather than newly collected expert scores on every generated idea."
+    },
+    {
+      "name": "PaperAudit-Bench",
+      "group": "benchmarks",
+      "url": "https://github.com/TU2021/PaperAudit",
+      "docs_url": "https://aclanthology.org/2026.emnlp-main.474/",
+      "description_en": "Document-level error-detection tasks and review code, including papers with synthetic errors.",
+      "description_zh": "提供论文级错误检测任务与评审代码，包含人为构造错误的论文。",
+      "verified_on": "2026-12-02",
+      "source_urls": [
+        "https://aclanthology.org/2026.emnlp-main.474/",
+        "https://github.com/TU2021/PaperAudit"
+      ],
+      "verification_note": "Official project documentation and linked paper checked; data and code were not downloaded or executed."
+    },
+    {
+      "name": "SPECTER2",
+      "group": "tools",
+      "url": "https://huggingface.co/allenai/specter2",
+      "docs_url": "https://aclanthology.org/2023.emnlp-main.338/",
+      "description_en": "Scientific paper embeddings with task-specific adapters for retrieval and analysis.",
+      "description_zh": "通过任务适配器生成科学论文表征，用于检索和分析。",
+      "verified_on": "2026-12-02",
+      "source_urls": [
+        "https://huggingface.co/allenai/specter2",
+        "https://aclanthology.org/2023.emnlp-main.338/"
+      ]
+    },
+    {
+      "name": "GROBID",
+      "group": "tools",
+      "url": "https://github.com/grobidOrg/grobid",
+      "docs_url": "https://grobid.readthedocs.io/en/latest/",
+      "description_en": "Extracting structured text, metadata and bibliographic references from scholarly PDFs.",
+      "description_zh": "从学术 PDF 中提取结构化文本、元数据和参考文献。",
+      "verified_on": "2026-12-02",
+      "source_urls": [
+        "https://github.com/kermitt2/grobid",
+        "https://github.com/grobidOrg/grobid"
+      ]
+    },
+    {
+      "name": "AI Games",
+      "group": "tools",
+      "url": "https://github.com/I4Replication/AI-Games",
+      "docs_url": "https://doi.org/10.1073/pnas.2524747123",
+      "description_en": "Data, study materials and code comparing AI-led, AI-assisted and human-only research reproducibility assessments.",
+      "description_zh": "提供比较 AI 主导、AI 辅助与纯人工科研复现核查的数据、研究材料和代码。",
+      "verified_on": "2026-12-02",
+      "source_urls": [
+        "https://github.com/I4Replication/AI-Games",
+        "https://osf.io/sz2g8/",
+        "https://doi.org/10.1073/pnas.2524747123"
+      ],
+      "verification_note": "Official I4Replication repository inspected. README lists data, R analysis code and preregistration; no package execution or data-file audit was performed."
+    }
+  ]
+}

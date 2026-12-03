@@ -1,0 +1,2056 @@
+{
+  "schema_version": 1,
+  "updated": "2026-12-03",
+  "scope": "The collection covers AI methods and empirical studies for understanding scientific content and assessing research contributions, with selected foundations of research measurement. The collection distinguishes research quality, novelty, disruption and citation impact. Published versions are preferred when available.",
+  "counting": "Each study has one publication record per repository; reading-guide links and resource entries do not add to the publication count.",
+  "source_catalogue": {
+    "repository": "https://github.com/jennygogogo/Awesome-AI-Metascience",
+    "commit": "67380d08416f9c8ad60cba8c1bd73b71d26604cc",
+    "supplemented_on": "2026-12-02"
+  },
+  "papers": [
+    {
+      "title": "Can ChatGPT evaluate research quality?",
+      "year": 2024,
+      "venue": "Journal of Data and Information Science",
+      "publication_type": "journal",
+      "url": "https://www.j-jdis.com/EN/10.2478/jdis-2024-0013",
+      "doi": "10.2478/jdis-2024-0013",
+      "arxiv_id": "2402.05519",
+      "category": "evaluation",
+      "subcategory": "quality",
+      "summary_en": "Compares repeated ChatGPT ratings with one author’s assessments of 51 papers; fine-grained quality discrimination remains uncertain.",
+      "summary_zh": "将 ChatGPT 多次评分与一位作者对自己 51 篇论文的评价比较，细粒度质量区分仍有局限。",
+      "source_urls": [
+        "https://www.j-jdis.com/EN/10.2478/jdis-2024-0013",
+        "https://arxiv.org/abs/2402.05519"
+      ],
+      "verification_note": "Metadata and abstract checked against the primary publication or author preprint; not a full-text systematic review.",
+      "code_url": null,
+      "data_url": null,
+      "id": "p-can-chatgpt-evaluate-research-quality-ed0115",
+      "verified_on": "2026-12-02",
+      "tags": [
+        "evaluation",
+        "quality"
+      ],
+      "section": "quality"
+    },
+    {
+      "title": "Evaluating research quality with Large Language Models: An analysis of ChatGPT’s effectiveness with different settings and inputs",
+      "year": 2025,
+      "venue": "Journal of Data and Information Science",
+      "publication_type": "journal",
+      "url": "https://www.j-jdis.com/EN/10.2478/jdis-2025-0011",
+      "doi": "10.2478/jdis-2025-0011",
+      "arxiv_id": "2408.06752",
+      "category": "evaluation",
+      "subcategory": "quality",
+      "summary_en": "Tests how input length, model choice, and instructions change quality estimates in a 51-paper case study.",
+      "summary_zh": "以 51 篇论文为案例，比较输入内容、模型选择和评价指令对质量评分的影响。",
+      "source_urls": [
+        "https://www.j-jdis.com/EN/10.2478/jdis-2025-0011",
+        "https://arxiv.org/abs/2408.06752"
+      ],
+      "verification_note": "Metadata and abstract checked against the primary publication or author preprint; not a full-text systematic review.",
+      "code_url": null,
+      "data_url": null,
+      "id": "p-evaluating-research-quality-with-large-language-5b8779",
+      "verified_on": "2026-12-02",
+      "tags": [
+        "evaluation",
+        "quality"
+      ],
+      "section": "quality"
+    },
+    {
+      "title": "In which fields can ChatGPT detect journal article quality? An evaluation of REF2021 results",
+      "year": 2025,
+      "venue": "Trends in Information Management",
+      "publication_type": "journal",
+      "url": "https://eprints.whiterose.ac.uk/id/eprint/230783/",
+      "doi": null,
+      "arxiv_id": "2409.16695",
+      "category": "evaluation",
+      "subcategory": "quality",
+      "summary_en": "Compares title-and-abstract scores with departmental REF averages across 34 fields, revealing substantial disciplinary differences.",
+      "summary_zh": "比较 34 个学科的标题摘要评分与院系 REF 均分，显示明显的学科差异。",
+      "source_urls": [
+        "https://eprints.whiterose.ac.uk/id/eprint/230783/",
+        "https://arxiv.org/abs/2409.16695"
+      ],
+      "verification_note": "Author institutional repository confirms 2025 journal publication; departmental averages are proxies, not article-level expert scores.",
+      "code_url": null,
+      "data_url": null,
+      "id": "p-in-which-fields-can-chatgpt-detect-journal-artic-22270f",
+      "verified_on": "2026-12-02",
+      "tags": [
+        "evaluation",
+        "quality"
+      ],
+      "section": "quality"
+    },
+    {
+      "title": "Estimating the quality of published medical research with ChatGPT",
+      "year": 2025,
+      "venue": "Information Processing & Management",
+      "publication_type": "journal",
+      "url": "https://doi.org/10.1016/j.ipm.2025.104123",
+      "doi": "10.1016/j.ipm.2025.104123",
+      "arxiv_id": "2411.01952",
+      "category": "evaluation",
+      "subcategory": "quality",
+      "summary_en": "Revisits clinical medicine using 9,872 papers and REF departmental scores, examining where LLM estimates and citation indicators diverge.",
+      "summary_zh": "以 9,872 篇临床医学论文和院系 REF 评分重新检验质量预测，考察模型评分与引文指标的差异。",
+      "source_urls": [
+        "https://doi.org/10.1016/j.ipm.2025.104123",
+        "https://arxiv.org/abs/2411.01952",
+        "https://www.sciencedirect.com/science/article/pii/S0306457325000652"
+      ],
+      "verification_note": "Publisher title uses Estimating; arXiv title uses Evaluating. Publication and DOI confirmed by arXiv journal reference and publisher search record; publisher direct fetch failed.",
+      "code_url": null,
+      "data_url": null,
+      "id": "p-estimating-the-quality-of-published-medical-rese-e9eca6",
+      "verified_on": "2026-12-02",
+      "tags": [
+        "evaluation",
+        "quality"
+      ],
+      "section": "quality"
+    },
+    {
+      "title": "Journal Quality Factors from ChatGPT: More meaningful than Impact Factors?",
+      "year": 2025,
+      "venue": "Journal of Data and Information Science",
+      "publication_type": "journal",
+      "url": "https://www.j-jdis.com/EN/10.2478/jdis-2025-0016",
+      "doi": "10.2478/jdis-2025-0016",
+      "arxiv_id": null,
+      "category": "evaluation",
+      "subcategory": "quality",
+      "summary_en": "Compares journal-level averages of LLM article ratings with national journal rankings and citation measures across 25 fields.",
+      "summary_zh": "将模型对论文评分的期刊均值，与 25 个学科的国家期刊分级和引文指标比较。",
+      "source_urls": [
+        "https://www.j-jdis.com/EN/10.2478/jdis-2025-0016"
+      ],
+      "verification_note": "Publisher metadata and indexed publisher abstract checked; journal-level evidence must not be treated as validation of individual-article judgments.",
+      "code_url": null,
+      "data_url": null,
+      "id": "p-journal-quality-factors-from-chatgpt-more-meanin-979b12",
+      "verified_on": "2026-12-02",
+      "tags": [
+        "evaluation",
+        "quality"
+      ],
+      "section": "quality"
+    },
+    {
+      "title": "Assessing the societal influence of academic research with ChatGPT: Impact case study evaluations",
+      "year": 2025,
+      "venue": "Journal of the Association for Information Science and Technology",
+      "publication_type": "journal",
+      "url": "https://asistdl.onlinelibrary.wiley.com/doi/full/10.1002/asi.25021",
+      "doi": "10.1002/asi.25021",
+      "arxiv_id": null,
+      "category": "evaluation",
+      "subcategory": "quality",
+      "summary_en": "Compares ChatGPT assessments of REF impact case studies with department-level impact scores, testing different input sections and evaluation prompts.",
+      "summary_zh": "以院系 REF 社会影响评分为参照，检验输入章节和评价指令对 ChatGPT 案例评分的影响。",
+      "source_urls": [
+        "https://asistdl.onlinelibrary.wiley.com/doi/full/10.1002/asi.25021"
+      ],
+      "verification_note": "Publisher abstract and methods checked; benchmark uses departmental mean impact-case scores, not public individual-case scores.",
+      "code_url": null,
+      "data_url": null,
+      "id": "p-assessing-the-societal-influence-of-academic-res-5643bc",
+      "verified_on": "2026-12-02",
+      "tags": [
+        "evaluation",
+        "quality"
+      ],
+      "section": "quality"
+    },
+    {
+      "title": "In Which Fields Do ChatGPT Scores Align More Closely with Research Quality than Do Citation Rates?",
+      "year": 2026,
+      "venue": "Journal of Data and Information Science",
+      "publication_type": "journal",
+      "url": "https://www.degruyterbrill.com/document/doi/10.1515/jdis-2026-0058/html",
+      "doi": "10.1515/jdis-2026-0058",
+      "arxiv_id": "2504.04464",
+      "category": "evaluation",
+      "subcategory": "quality",
+      "summary_en": "Compares ChatGPT scores and citation rates against department-level REF quality averages across 34 fields.",
+      "summary_zh": "以院系层面的 REF 平均质量分数为参照，在 34 个领域比较 ChatGPT 评分与引文率。",
+      "source_urls": [
+        "https://www.degruyterbrill.com/document/doi/10.1515/jdis-2026-0058/html",
+        "https://eprints.whiterose.ac.uk/id/eprint/244074/"
+      ],
+      "verification_note": "2026 publisher article, abstract and methods checked; title differs from earlier arXiv version; REF aggregate profiles are the reference.",
+      "code_url": null,
+      "data_url": null,
+      "id": "p-in-which-fields-do-chatgpt-scores-align-more-clo-d8d152",
+      "verified_on": "2026-12-02",
+      "tags": [
+        "evaluation",
+        "quality"
+      ],
+      "section": "quality"
+    },
+    {
+      "title": "Large language models for post-publication peer review: Evidence from expert recommendations and citation indicators",
+      "year": 2026,
+      "venue": "Journal of the Association for Information Science and Technology",
+      "publication_type": "journal",
+      "url": "https://asistdl.onlinelibrary.wiley.com/doi/10.1002/asi.70139",
+      "doi": "10.1002/asi.70139",
+      "arxiv_id": null,
+      "category": "evaluation",
+      "subcategory": "quality",
+      "summary_en": "Tests expert-recommendation screening and finer ratings on H1 Connect, finding that coarse screening is easier than nuanced assessment.",
+      "summary_zh": "基于 H1 Connect 专家推荐，比较粗粒度筛选与细粒度评分，发现后者明显更难。",
+      "source_urls": [
+        "https://asistdl.onlinelibrary.wiley.com/doi/10.1002/asi.70139?af=R"
+      ],
+      "verification_note": "Publisher indexed full abstract checked; first published 27 November 2026. Direct canonical publisher fetch was unavailable.",
+      "code_url": null,
+      "data_url": null,
+      "id": "p-large-language-models-for-post-publication-peer-589827",
+      "verified_on": "2026-12-02",
+      "tags": [
+        "evaluation",
+        "quality"
+      ],
+      "section": "quality"
+    },
+    {
+      "title": "Research quality evaluation by AI in the era of large language models: advantages, disadvantages, and systemic effects – An opinion paper",
+      "year": 2025,
+      "venue": "Scientometrics",
+      "publication_type": "perspective",
+      "url": "https://link.springer.com/article/10.1007/s11192-025-05361-8",
+      "doi": "10.1007/s11192-025-05361-8",
+      "arxiv_id": "2506.07748",
+      "category": "evaluation",
+      "subcategory": "quality",
+      "summary_en": "Discusses what AI-generated quality indicators might add to bibliometrics and how their use could change research incentives.",
+      "summary_zh": "讨论 AI 质量指标能为科学计量补充什么，以及它们可能如何改变科研激励。",
+      "source_urls": [
+        "https://link.springer.com/article/10.1007/s11192-025-05361-8"
+      ],
+      "verification_note": "Publisher metadata and abstract checked; opinion paper, not a new validation experiment.",
+      "code_url": null,
+      "data_url": null,
+      "id": "p-research-quality-evaluation-by-ai-in-the-era-of-fed549",
+      "verified_on": "2026-12-02",
+      "tags": [
+        "evaluation",
+        "quality"
+      ],
+      "section": "quality"
+    },
+    {
+      "title": "Estimating the deep replicability of scientific findings using human and artificial intelligence",
+      "year": 2020,
+      "venue": "PNAS",
+      "publication_type": "journal",
+      "url": "https://doi.org/10.1073/pnas.1909046117",
+      "doi": "10.1073/pnas.1909046117",
+      "arxiv_id": null,
+      "category": "evaluation",
+      "subcategory": "quality",
+      "summary_en": "Trains a model on known replication outcomes and tests generalization to other studies; predicted replicability is not a replication result.",
+      "summary_zh": "以已有复现结果训练模型并检验跨研究泛化；预测可复现性并不等同于实际完成复现。",
+      "source_urls": [
+        "https://doi.org/10.1073/pnas.1909046117",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7245108/",
+        "https://pubmed.ncbi.nlm.nih.gov/32366645/",
+        "https://www.kellogg.northwestern.edu/academics-research/research/detail/2020/estimating-the-deep-replicability-of-scientific-findings-using-human/"
+      ],
+      "verification_note": "Publication metadata and original abstract checked through PubMed, PMC indexed text and author institution. Pre-LLM machine-learning baseline; not direct scientific contribution measurement.",
+      "code_url": null,
+      "data_url": null,
+      "id": "p-estimating-the-deep-replicability-of-scientific-757093",
+      "verified_on": "2026-12-02",
+      "tags": [
+        "evaluation",
+        "quality"
+      ],
+      "section": "quality"
+    },
+    {
+      "title": "Evaluating and Enhancing Large Language Models for Novelty Assessment in Scholarly Publications",
+      "year": 2025,
+      "venue": "AISD workshop",
+      "publication_type": "conference",
+      "url": "https://aclanthology.org/2025.aisd-main.5/",
+      "doi": "10.18653/v1/2025.aisd-main.5",
+      "arxiv_id": "2409.16605",
+      "category": "evaluation",
+      "subcategory": "novelty",
+      "summary_en": "Introduces SchNovel and retrieval-assisted assessment; its paper-pair labels assume the more recent paper is more novel.",
+      "summary_zh": "提出 SchNovel 与检索辅助评价方法；其论文配对标签以较晚发表作为更新颖的代理。",
+      "source_urls": [
+        "https://aclanthology.org/2025.aisd-main.5/"
+      ],
+      "verification_note": "Official workshop proceedings and full abstract checked. Temporal proxy is stated explicitly and must not be described as expert novelty gold labels.",
+      "code_url": null,
+      "data_url": null,
+      "id": "p-evaluating-and-enhancing-large-language-models-f-3a8fb1",
+      "verified_on": "2026-12-02",
+      "tags": [
+        "evaluation",
+        "novelty"
+      ],
+      "section": "novelty"
+    },
+    {
+      "title": "NovBench: Evaluating Large Language Models on Academic Paper Novelty Assessment",
+      "year": 2026,
+      "venue": "Findings of ACL",
+      "publication_type": "conference",
+      "url": "https://aclanthology.org/2026.findings-acl.1607/",
+      "doi": "10.18653/v1/2026.findings-acl.1607",
+      "arxiv_id": "2604.11543",
+      "category": "evaluation",
+      "subcategory": "novelty",
+      "summary_en": "Evaluates novelty explanations against expert reviews using 1,684 paper–review pairs and four assessment dimensions.",
+      "summary_zh": "以 1,684 组论文—评审对为基础，从四个维度评价模型生成的新颖性意见。",
+      "source_urls": [
+        "https://aclanthology.org/2026.findings-acl.1607/",
+        "https://github.com/njust-winchy/llm4novelty"
+      ],
+      "verification_note": "Metadata and abstract checked against the primary publication or author preprint; not a full-text systematic review.",
+      "code_url": "https://github.com/njust-winchy/llm4novelty",
+      "data_url": null,
+      "id": "p-novbench-evaluating-large-language-models-on-aca-a2a1a1",
+      "verified_on": "2026-12-02",
+      "tags": [
+        "evaluation",
+        "novelty"
+      ],
+      "section": "novelty"
+    },
+    {
+      "title": "SciImpact: A Multi-Dimensional, Multi-Field Benchmark for Scientific Impact Prediction",
+      "year": 2026,
+      "venue": "Findings of ACL",
+      "publication_type": "conference",
+      "url": "https://aclanthology.org/2026.findings-acl.1445/",
+      "doi": "10.18653/v1/2026.findings-acl.1445",
+      "arxiv_id": null,
+      "category": "evaluation",
+      "subcategory": "quality",
+      "summary_en": "Tests pairwise impact prediction across 19 fields using citation, award, patent, media, and research-artifact signals.",
+      "summary_zh": "结合引文、奖项、专利、媒体和研究产物信号，评测 19 个学科中的成对影响力预测。",
+      "source_urls": [
+        "https://aclanthology.org/2026.findings-acl.1445/",
+        "https://flypig23.github.io/sciimpact-homepage/"
+      ],
+      "verification_note": "Official proceedings abstract and project page checked; these are heterogeneous impact indicators, not a single gold standard of scientific merit.",
+      "code_url": null,
+      "data_url": null,
+      "id": "p-sciimpact-a-multi-dimensional-multi-field-benchm-0d81b1",
+      "verified_on": "2026-12-02",
+      "tags": [
+        "evaluation",
+        "novelty",
+        "quality"
+      ],
+      "section": "quality"
+    },
+    {
+      "title": "Is This Idea Novel? An Automated Benchmark for Judgment of Research Ideas",
+      "year": 2026,
+      "venue": "LREC",
+      "publication_type": "conference",
+      "url": "https://aclanthology.org/2026.lrec-1.370/",
+      "doi": "10.63317/4c3gy3f7epnj",
+      "arxiv_id": "2603.10303",
+      "category": "evaluation",
+      "subcategory": "novelty",
+      "summary_en": "Introduces RINoBench to compare novelty scores and explanations with expert judgments of 1,381 research ideas.",
+      "summary_zh": "提出 RINoBench，将模型的新颖性评分及解释与 1,381 个研究想法的专家判断比较。",
+      "source_urls": [
+        "https://aclanthology.org/2026.lrec-1.370/",
+        "https://arxiv.org/abs/2603.10303"
+      ],
+      "verification_note": "Official LREC 2026 proceedings checked; DOI is 10.63317/4c3gy3f7epnj, not an inferred ACL-prefix DOI.",
+      "code_url": "https://github.com/TimSchopf/RINoBench",
+      "data_url": "https://github.com/TimSchopf/RINoBench",
+      "id": "p-is-this-idea-novel-an-automated-benchmark-for-ju-44777a",
+      "verified_on": "2026-12-02",
+      "tags": [
+        "evaluation",
+        "novelty"
+      ],
+      "section": "novelty"
+    },
+    {
+      "title": "Harnessing Large Language Models for Scientific Novelty Detection",
+      "year": 2025,
+      "venue": "arXiv",
+      "publication_type": "preprint",
+      "url": "https://arxiv.org/abs/2505.24615",
+      "doi": null,
+      "arxiv_id": "2505.24615",
+      "category": "evaluation",
+      "subcategory": "novelty",
+      "summary_en": "Builds marketing and NLP novelty datasets and studies retrieval that matches research ideas rather than surface wording.",
+      "summary_zh": "构建营销学和 NLP 新颖性数据集，探索按研究想法而非表面措辞检索相关工作。",
+      "source_urls": [
+        "https://arxiv.org/abs/2505.24615",
+        "https://github.com/SenticNet/novelty-detection"
+      ],
+      "verification_note": "arXiv abstract and submission metadata checked; no formal publication verified. Anonymous code URL omitted. On 2026-12-02, the public SenticNet implementation was verified against its title and README; it provides code and datasets, superseding the earlier omitted anonymous URL. No formal venue verified.",
+      "code_url": "https://github.com/SenticNet/novelty-detection",
+      "data_url": "https://github.com/SenticNet/novelty-detection",
+      "id": "p-harnessing-large-language-models-for-scientific-043582",
+      "verified_on": "2026-12-02",
+      "tags": [
+        "evaluation",
+        "novelty"
+      ],
+      "section": "novelty"
+    },
+    {
+      "title": "On the Limits of LLM-as-Judge for Scientific Novelty Assessment",
+      "year": 2026,
+      "venue": "arXiv",
+      "publication_type": "preprint",
+      "url": "https://arxiv.org/abs/2606.12071",
+      "doi": null,
+      "arxiv_id": "2606.12071",
+      "category": "evaluation",
+      "subcategory": "novelty",
+      "summary_en": "Uses RQ-Bench to compare model and expert judgments of research questions, exposing divergent novelty preferences.",
+      "summary_zh": "通过 RQ-Bench 比较模型与专家对研究问题的判断，揭示两者在新颖性偏好上的分歧。",
+      "source_urls": [
+        "https://arxiv.org/abs/2606.12071"
+      ],
+      "verification_note": "Original arXiv indexed abstract and metadata checked; direct fetch failed; full text not inspected and venue not verified.",
+      "code_url": null,
+      "data_url": null,
+      "id": "p-on-the-limits-of-llm-as-judge-for-scientific-nov-0360bc",
+      "verified_on": "2026-12-02",
+      "tags": [
+        "evaluation",
+        "novelty"
+      ],
+      "section": "novelty"
+    },
+    {
+      "title": "ReviewerGPT? An Exploratory Study on Using Large Language Models for Paper Reviewing",
+      "year": 2023,
+      "venue": "arXiv",
+      "publication_type": "preprint",
+      "url": "https://arxiv.org/abs/2306.00622",
+      "doi": null,
+      "arxiv_id": "2306.00622",
+      "category": "evaluation",
+      "subcategory": "peer-review",
+      "summary_en": "Separates error detection, checklist verification, and paper comparison, showing why success on one reviewing task does not establish overall judgment.",
+      "summary_zh": "分别测试找错、核对清单与论文比较，说明某项审稿任务上的表现不能代表整体评价能力。",
+      "source_urls": [
+        "https://arxiv.org/abs/2306.00622",
+        "https://github.com/niharshah/ReviewerGPT2023"
+      ],
+      "verification_note": "Metadata and abstract checked against the primary publication or author preprint; not a full-text systematic review.",
+      "code_url": "https://github.com/niharshah/ReviewerGPT2023",
+      "data_url": null,
+      "id": "p-reviewergpt-an-exploratory-study-on-using-large-0c0131",
+      "verified_on": "2026-12-02",
+      "tags": [
+        "evaluation",
+        "peer-review"
+      ],
+      "section": "peer-review"
+    },
+    {
+      "title": "Can Large Language Models Provide Useful Feedback on Research Papers? A Large-Scale Empirical Analysis",
+      "year": 2024,
+      "venue": "NEJM AI",
+      "publication_type": "journal",
+      "url": "https://doi.org/10.1056/AIoa2400196",
+      "doi": "10.1056/AIoa2400196",
+      "arxiv_id": "2310.01783",
+      "category": "evaluation",
+      "subcategory": "peer-review",
+      "summary_en": "Compares GPT-4 feedback with human reviews and asks researchers how useful the feedback is for their own manuscripts.",
+      "summary_zh": "将 GPT-4 反馈与人工评审比较，并调查研究者对自己论文所获反馈的实际感受。",
+      "source_urls": [
+        "https://doi.org/10.1056/AIoa2400196",
+        "https://arxiv.org/abs/2310.01783",
+        "https://pubmed.ncbi.nlm.nih.gov/42932702/"
+      ],
+      "verification_note": "Final journal metadata and abstract verified through PubMed; arXiv author abstract also checked. Feedback overlap/usefulness does not establish reliable acceptance decisions.",
+      "code_url": null,
+      "data_url": null,
+      "id": "p-can-large-language-models-provide-useful-feedbac-87f977",
+      "verified_on": "2026-12-02",
+      "tags": [
+        "evaluation",
+        "peer-review"
+      ],
+      "section": "peer-review"
+    },
+    {
+      "title": "MARG: Multi-Agent Review Generation for Scientific Papers",
+      "year": 2024,
+      "venue": "arXiv",
+      "publication_type": "preprint",
+      "url": "https://arxiv.org/abs/2401.04259",
+      "doi": null,
+      "arxiv_id": "2401.04259",
+      "category": "evaluation",
+      "subcategory": "peer-review",
+      "summary_en": "Distributes full papers across specialized agents and evaluates the specificity and usefulness of their feedback in a user study.",
+      "summary_zh": "将论文内容分配给不同专长的智能体，通过用户研究评估反馈的具体程度和实用性。",
+      "source_urls": [
+        "https://arxiv.org/abs/2401.04259",
+        "https://github.com/allenai/marg-reviewer"
+      ],
+      "verification_note": "Metadata and abstract checked against the primary publication or author preprint; not a full-text systematic review.",
+      "code_url": "https://github.com/allenai/marg-reviewer",
+      "data_url": null,
+      "id": "p-marg-multi-agent-review-generation-for-scientifi-16c25b",
+      "verified_on": "2026-12-02",
+      "tags": [
+        "evaluation",
+        "peer-review"
+      ],
+      "section": "peer-review"
+    },
+    {
+      "title": "Reviewer2: Optimizing Review Generation Through Prompt Generation",
+      "year": 2024,
+      "venue": "arXiv",
+      "publication_type": "preprint",
+      "url": "https://arxiv.org/abs/2402.10886",
+      "doi": null,
+      "arxiv_id": "2402.10886",
+      "category": "evaluation",
+      "subcategory": "peer-review",
+      "summary_en": "Generates review aspects before drafting feedback, aiming to cover a wider range of reviewer concerns.",
+      "summary_zh": "先生成评审关注点，再撰写反馈，以覆盖更丰富的审稿意见。",
+      "source_urls": [
+        "https://arxiv.org/abs/2402.10886",
+        "https://github.com/ZhaolinGao/Reviewer2",
+        "https://huggingface.co/datasets/GitBag/Reviewer2_PGE_cleaned"
+      ],
+      "verification_note": "Metadata and abstract checked against the primary publication or author preprint; not a full-text systematic review.",
+      "code_url": "https://github.com/ZhaolinGao/Reviewer2",
+      "data_url": "https://huggingface.co/datasets/GitBag/Reviewer2_PGE_cleaned",
+      "id": "p-reviewer2-optimizing-review-generation-through-p-8c810b",
+      "verified_on": "2026-12-02",
+      "tags": [
+        "evaluation",
+        "peer-review"
+      ],
+      "section": "peer-review"
+    },
+    {
+      "title": "AgentReview: Exploring Peer Review Dynamics with LLM Agents",
+      "year": 2024,
+      "venue": "EMNLP",
+      "publication_type": "conference",
+      "url": "https://aclanthology.org/2024.emnlp-main.70/",
+      "doi": "10.18653/v1/2024.emnlp-main.70",
+      "arxiv_id": null,
+      "category": "evaluation",
+      "subcategory": "peer-review",
+      "summary_en": "Simulates interactions among authors, reviewers, and chairs to explore how assumptions about reviewer behavior change decisions.",
+      "summary_zh": "模拟作者、审稿人与领域主席的互动，考察对评审行为的不同设定如何改变决定。",
+      "source_urls": [
+        "https://aclanthology.org/2024.emnlp-main.70/"
+      ],
+      "verification_note": "Official proceedings and abstract checked; results are from agent simulations, not causal estimates of real peer review.",
+      "code_url": null,
+      "data_url": null,
+      "id": "p-agentreview-exploring-peer-review-dynamics-with-2e100a",
+      "verified_on": "2026-12-02",
+      "tags": [
+        "evaluation",
+        "peer-review"
+      ],
+      "section": "peer-review"
+    },
+    {
+      "title": "LLMs Assist NLP Researchers: Critique Paper (Meta-)Reviewing",
+      "year": 2024,
+      "venue": "EMNLP",
+      "publication_type": "conference",
+      "url": "https://aclanthology.org/2024.emnlp-main.292/",
+      "doi": "10.18653/v1/2024.emnlp-main.292",
+      "arxiv_id": null,
+      "category": "evaluation",
+      "subcategory": "peer-review",
+      "summary_en": "Introduces ReviewCritique with expert annotations of review deficiencies to examine both reviewing and meta-reviewing.",
+      "summary_zh": "构建带专家缺陷标注的 ReviewCritique，检验模型生成评审和识别评审问题的能力。",
+      "source_urls": [
+        "https://aclanthology.org/2024.emnlp-main.292/",
+        "https://aclanthology.org/2024.emnlp-main.292.pdf"
+      ],
+      "verification_note": "Metadata and abstract checked against the primary publication or author preprint; not a full-text systematic review.",
+      "code_url": "https://github.com/jiangshdd/ReviewCritique",
+      "data_url": "https://github.com/jiangshdd/ReviewCritique",
+      "id": "p-llms-assist-nlp-researchers-critique-paper-meta-f91153",
+      "verified_on": "2026-12-02",
+      "tags": [
+        "evaluation",
+        "peer-review"
+      ],
+      "section": "peer-review"
+    },
+    {
+      "title": "OpenReviewer: A Specialized Large Language Model for Generating Critical Scientific Paper Reviews",
+      "year": 2025,
+      "venue": "NAACL System Demonstrations",
+      "publication_type": "conference",
+      "url": "https://aclanthology.org/2025.naacl-demo.44/",
+      "doi": "10.18653/v1/2025.naacl-demo.44",
+      "arxiv_id": null,
+      "category": "evaluation",
+      "subcategory": "peer-review",
+      "summary_en": "Fine-tunes an open model on expert reviews and compares its critical feedback and rating distribution with general-purpose models.",
+      "summary_zh": "利用专家评审微调开放模型，比较其批评性反馈和评分分布与通用模型的差别。",
+      "source_urls": [
+        "https://aclanthology.org/2025.naacl-demo.44/"
+      ],
+      "verification_note": "Official demonstration proceedings checked; matching rating distributions is not equivalent to individual-paper accuracy.",
+      "code_url": null,
+      "data_url": null,
+      "id": "p-openreviewer-a-specialized-large-language-model-f8439b",
+      "verified_on": "2026-12-02",
+      "tags": [
+        "evaluation",
+        "peer-review"
+      ],
+      "section": "peer-review"
+    },
+    {
+      "title": "ReviewRL: Towards Automated Scientific Review with RL",
+      "year": 2025,
+      "venue": "EMNLP",
+      "publication_type": "conference",
+      "url": "https://aclanthology.org/2025.emnlp-main.857/",
+      "doi": "10.18653/v1/2025.emnlp-main.857",
+      "arxiv_id": null,
+      "category": "evaluation",
+      "subcategory": "peer-review",
+      "summary_en": "Combines literature retrieval, supervised training, and reinforcement learning to improve review generation and rating consistency.",
+      "summary_zh": "结合文献检索、监督训练和强化学习，改进评审生成与评分一致性。",
+      "source_urls": [
+        "https://aclanthology.org/2025.emnlp-main.857/"
+      ],
+      "verification_note": "Official proceedings abstract checked; reported evaluation includes rule-based and model-based metrics, not solely independent expert validation.",
+      "code_url": null,
+      "data_url": null,
+      "id": "p-reviewrl-towards-automated-scientific-review-wit-76233d",
+      "verified_on": "2026-12-02",
+      "tags": [
+        "evaluation",
+        "peer-review"
+      ],
+      "section": "peer-review"
+    },
+    {
+      "title": "ReviewEval: An Evaluation Framework for AI-Generated Reviews",
+      "year": 2025,
+      "venue": "Findings of EMNLP",
+      "publication_type": "conference",
+      "url": "https://aclanthology.org/2025.findings-emnlp.1120/",
+      "doi": "10.18653/v1/2025.findings-emnlp.1120",
+      "arxiv_id": null,
+      "category": "evaluation",
+      "subcategory": "peer-review",
+      "summary_en": "Evaluates factuality, depth, usefulness, and guideline adherence, alongside an iterative review-generation agent.",
+      "summary_zh": "从事实准确性、分析深度、建设性与规范遵循评价 AI 评审，并提出迭代生成评审的智能体。",
+      "source_urls": [
+        "https://aclanthology.org/2025.findings-emnlp.1120/"
+      ],
+      "verification_note": "Metadata and abstract checked against the primary publication or author preprint; not a full-text systematic review.",
+      "code_url": null,
+      "data_url": null,
+      "id": "p-revieweval-an-evaluation-framework-for-ai-genera-deaf5b",
+      "verified_on": "2026-12-02",
+      "tags": [
+        "evaluation",
+        "peer-review"
+      ],
+      "section": "peer-review"
+    },
+    {
+      "title": "Mind the Blind Spots: A Focus-Level Evaluation Framework for LLM Reviews",
+      "year": 2025,
+      "venue": "EMNLP",
+      "publication_type": "conference",
+      "url": "https://aclanthology.org/2025.emnlp-main.1805/",
+      "doi": "10.18653/v1/2025.emnlp-main.1805",
+      "arxiv_id": null,
+      "category": "evaluation",
+      "subcategory": "peer-review",
+      "summary_en": "Compares what models and experts emphasize in reviews, including the tendency to overlook novelty when identifying weaknesses.",
+      "summary_zh": "比较模型和专家在评审中关注什么，分析模型在指出不足时忽视新颖性的问题。",
+      "source_urls": [
+        "https://aclanthology.org/2025.emnlp-main.1805/"
+      ],
+      "verification_note": "Metadata and abstract checked against the primary publication or author preprint; not a full-text systematic review.",
+      "code_url": null,
+      "data_url": "https://figshare.com/s/d5adf26c802527dd0f62",
+      "id": "p-mind-the-blind-spots-a-focus-level-evaluation-fr-7d54d9",
+      "verified_on": "2026-12-02",
+      "tags": [
+        "evaluation",
+        "peer-review"
+      ],
+      "section": "peer-review"
+    },
+    {
+      "title": "Can We Automate Scientific Reviewing?",
+      "year": 2022,
+      "venue": "Journal of Artificial Intelligence Research",
+      "publication_type": "journal",
+      "url": "https://jair.org/index.php/jair/article/view/12862",
+      "doi": "10.1613/jair.1.12862",
+      "arxiv_id": "2102.00176",
+      "category": "evaluation",
+      "subcategory": "peer-review",
+      "summary_en": "An early study of review generation that separates broad coverage of a paper from factual and constructive criticism.",
+      "summary_zh": "较早系统研究自动审稿的工作，区分意见覆盖面与批评的事实依据、建设性。",
+      "source_urls": [
+        "https://jair.org/index.php/jair/article/view/12862",
+        "https://doi.org/10.1613/jair.1.12862"
+      ],
+      "verification_note": "Metadata and abstract checked against the primary publication or author preprint; not a full-text systematic review.",
+      "code_url": "https://github.com/neulab/ReviewAdvisor",
+      "data_url": "https://github.com/neulab/ReviewAdvisor",
+      "id": "p-can-we-automate-scientific-reviewing-94687a",
+      "verified_on": "2026-12-02",
+      "tags": [
+        "evaluation",
+        "peer-review"
+      ],
+      "section": "peer-review"
+    },
+    {
+      "title": "A large-scale randomized study of large language model feedback in peer review",
+      "year": 2026,
+      "venue": "Nature Machine Intelligence",
+      "publication_type": "journal",
+      "url": "https://www.nature.com/articles/s42256-026-01188-x",
+      "doi": "10.1038/s42256-026-01188-x",
+      "arxiv_id": null,
+      "category": "evaluation",
+      "subcategory": "peer-review",
+      "summary_en": "Tests an agent that gives feedback to human reviewers during ICLR 2025, examining review quality and reviewer–author engagement.",
+      "summary_zh": "在 ICLR 2025 中随机测试向人工审稿人提供反馈的智能体，考察评审质量与评审双方互动。",
+      "source_urls": [
+        "https://www.nature.com/articles/s42256-026-01188-x"
+      ],
+      "verification_note": "Publisher indexed abstract and publication metadata checked; published 23 February 2026. This evaluates feedback to reviewers, not replacing them.",
+      "code_url": "https://github.com/zou-group/review_feedback_agent",
+      "data_url": "https://openreview.net/group?id=ICLR.cc/2025/Conference",
+      "id": "p-a-large-scale-randomized-study-of-large-language-d79e8e",
+      "verified_on": "2026-12-02",
+      "tags": [
+        "evaluation",
+        "peer-review"
+      ],
+      "section": "peer-review"
+    },
+    {
+      "title": "ReviewGrounder: Improving Review Substantiveness with Rubric-Guided, Tool-Integrated Agents",
+      "year": 2026,
+      "venue": "ACL",
+      "publication_type": "conference",
+      "url": "https://aclanthology.org/2026.acl-long.1477/",
+      "doi": "10.18653/v1/2026.acl-long.1477",
+      "arxiv_id": "2604.14261",
+      "category": "evaluation",
+      "subcategory": "peer-review",
+      "summary_en": "Introduces a rubric-based ReviewBench and a tool-using agent that grounds draft criticisms in paper-specific evidence.",
+      "summary_zh": "提出基于评审细则的 ReviewBench，并用工具型智能体为初稿批评补充针对该论文的证据。",
+      "source_urls": [
+        "https://aclanthology.org/2026.acl-long.1477/"
+      ],
+      "verification_note": "Official ACL proceedings checked. Its ReviewBench is distinct from the bioRxiv manuscript-review benchmark and the unrelated code-review benchmark.",
+      "code_url": "https://github.com/EigenTom/ReviewGrounder",
+      "data_url": null,
+      "id": "p-reviewgrounder-improving-review-substantiveness-056b48",
+      "verified_on": "2026-12-02",
+      "tags": [
+        "evaluation",
+        "peer-review"
+      ],
+      "section": "peer-review"
+    },
+    {
+      "title": "Research evaluation with ChatGPT: is it age, country, length, or field biased?",
+      "year": 2025,
+      "venue": "Scientometrics",
+      "publication_type": "journal",
+      "url": "https://link.springer.com/article/10.1007/s11192-025-05393-0",
+      "doi": "10.1007/s11192-025-05393-0",
+      "arxiv_id": null,
+      "category": "evaluation",
+      "subcategory": "reliability",
+      "summary_en": "Examines how article year, field, country, and abstract length relate to ChatGPT quality scores across 117,650 papers.",
+      "summary_zh": "在 117,650 篇论文中考察发表年份、学科、国家和摘要长度与 ChatGPT 质量评分的关系。",
+      "source_urls": [
+        "https://link.springer.com/article/10.1007/s11192-025-05393-0"
+      ],
+      "verification_note": "Publisher abstract and methods inspected; observed country differences are not automatically causal discrimination.",
+      "code_url": null,
+      "data_url": null,
+      "id": "p-research-evaluation-with-chatgpt-is-it-age-count-34c1ac",
+      "verified_on": "2026-12-02",
+      "tags": [
+        "evaluation",
+        "reliability"
+      ],
+      "section": "reliability"
+    },
+    {
+      "title": "Justice in Judgment: Unveiling (Hidden) Bias in LLM-assisted Peer Reviews",
+      "year": 2026,
+      "venue": "Findings of ACL",
+      "publication_type": "conference",
+      "url": "https://aclanthology.org/2026.findings-acl.14/",
+      "doi": "10.18653/v1/2026.findings-acl.14",
+      "arxiv_id": "2509.13400",
+      "category": "evaluation",
+      "subcategory": "reliability",
+      "summary_en": "Changes author metadata while holding papers fixed to test affiliation, gender, seniority, and publication-history effects.",
+      "summary_zh": "保持论文内容不变、替换作者信息，检验机构、性别、资历与发表记录对评审的影响。",
+      "source_urls": [
+        "https://aclanthology.org/2026.findings-acl.14/"
+      ],
+      "verification_note": "Metadata and abstract checked against the primary publication or author preprint; not a full-text systematic review.",
+      "code_url": null,
+      "data_url": null,
+      "id": "p-justice-in-judgment-unveiling-hidden-bias-in-llm-545414",
+      "verified_on": "2026-12-02",
+      "tags": [
+        "evaluation",
+        "reliability"
+      ],
+      "section": "reliability"
+    },
+    {
+      "title": "Style over Substance? Linguistic Bias in LLM-based Peer Review",
+      "year": 2026,
+      "venue": "arXiv",
+      "publication_type": "preprint",
+      "url": "https://arxiv.org/abs/2610.35254",
+      "doi": null,
+      "arxiv_id": "2610.35254",
+      "category": "evaluation",
+      "subcategory": "reliability",
+      "summary_en": "Rewrites linguistic style while aiming to preserve scientific content, testing whether reviewers reward confident rhetoric.",
+      "summary_zh": "在尽量保留科学内容的前提下改变语言风格，测试模型评审是否偏爱自信的表达。",
+      "source_urls": [
+        "https://arxiv.org/abs/2610.35254"
+      ],
+      "verification_note": "arXiv indexed original abstract and submission date checked; extraction artifact “Copy title” removed from title; direct fetch failed.",
+      "code_url": null,
+      "data_url": null,
+      "id": "p-style-over-substance-linguistic-bias-in-llm-base-4bce67",
+      "verified_on": "2026-12-02",
+      "tags": [
+        "evaluation",
+        "reliability"
+      ],
+      "section": "reliability"
+    },
+    {
+      "title": "Large language models and human judgement in scientific peer review: evidence from over 1000 published economics papers",
+      "year": 2026,
+      "venue": "Economica",
+      "publication_type": "journal",
+      "url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/ecca.70076",
+      "doi": "10.1111/ecca.70076",
+      "arxiv_id": null,
+      "category": "evaluation",
+      "subcategory": "reliability",
+      "summary_en": "Uses preregistered experiments on economics papers to study rating differences across models and biases from author prestige and affiliation.",
+      "summary_zh": "通过经济学论文的预注册实验，研究模型间评分差异及作者声望、机构信息引发的偏见。",
+      "source_urls": [
+        "https://onlinelibrary.wiley.com/doi/abs/10.1111/ecca.70076"
+      ],
+      "verification_note": "Publisher abstract and Early View date checked: 9 October 2026. Journal rank and citations serve as quality proxies, not direct expert article-level gold judgments.",
+      "code_url": null,
+      "data_url": null,
+      "id": "p-large-language-models-and-human-judgement-in-sci-414868",
+      "verified_on": "2026-12-02",
+      "tags": [
+        "evaluation",
+        "reliability"
+      ],
+      "section": "reliability"
+    },
+    {
+      "title": "LLM-as-a-Reviewer: Benchmarking Their Ability, Divergence, and Prompt Injection Resistance as Paper Reviewers",
+      "year": 2026,
+      "venue": "arXiv",
+      "publication_type": "preprint",
+      "url": "https://arxiv.org/abs/2605.25415",
+      "doi": null,
+      "arxiv_id": "2605.25415",
+      "category": "evaluation",
+      "subcategory": "reliability",
+      "summary_en": "Benchmarks rating calibration, differences from human reviews, and resistance to hidden prompt injection across 898 papers.",
+      "summary_zh": "在 898 篇论文上评测评分校准、与人工评审的差异，以及对隐藏提示注入的抵抗能力。",
+      "source_urls": [
+        "https://arxiv.org/abs/2605.25415"
+      ],
+      "verification_note": "Metadata and abstract checked against the primary publication or author preprint; not a full-text systematic review.",
+      "code_url": null,
+      "data_url": null,
+      "id": "p-llm-as-a-reviewer-benchmarking-their-ability-div-c77eff",
+      "verified_on": "2026-12-02",
+      "tags": [
+        "evaluation",
+        "reliability"
+      ],
+      "section": "reliability"
+    },
+    {
+      "title": "PRAIB: Peer Review AI Benchmark of Behaviour of LLM-Assisted Reviewing",
+      "year": 2026,
+      "venue": "arXiv",
+      "publication_type": "preprint",
+      "url": "https://arxiv.org/abs/2605.29815",
+      "doi": null,
+      "arxiv_id": "2605.29815",
+      "category": "evaluation",
+      "subcategory": "reliability",
+      "summary_en": "Compares model and human reviewing behavior through specificity, style, ratings, and coverage of concrete weaknesses.",
+      "summary_zh": "从具体程度、语言风格、评分和对具体缺陷的覆盖，比较模型与人工评审行为。",
+      "source_urls": [
+        "https://arxiv.org/abs/2605.29815"
+      ],
+      "verification_note": "Original arXiv indexed abstract and metadata checked; direct fetch failed; no formal venue verified.",
+      "code_url": null,
+      "data_url": null,
+      "id": "p-praib-peer-review-ai-benchmark-of-behaviour-of-l-d606f9",
+      "verified_on": "2026-12-02",
+      "tags": [
+        "evaluation",
+        "reliability"
+      ],
+      "section": "reliability"
+    },
+    {
+      "title": "Large Language Models as Peer Reviewers: Prompt Sensitivity and Model-Dependent Reproducibility",
+      "year": 2026,
+      "venue": "Academic Radiology",
+      "publication_type": "journal",
+      "url": "https://doi.org/10.1016/j.acra.2026.04.046",
+      "doi": "10.1016/j.acra.2026.04.046",
+      "arxiv_id": null,
+      "category": "evaluation",
+      "subcategory": "reliability",
+      "summary_en": "Repeats reviews of 15 radiology papers across models and prompts to distinguish decision stability from grounded critique.",
+      "summary_zh": "在不同模型和提示下重复评审 15 篇放射学论文，区分决定的稳定性与批评是否有原文依据。",
+      "source_urls": [
+        "https://doi.org/10.1016/j.acra.2026.04.046",
+        "https://www.sciencedirect.com/science/article/pii/S107663322600365X",
+        "https://pubmed.ncbi.nlm.nih.gov/42624573/"
+      ],
+      "verification_note": "Publisher metadata and PubMed original abstract checked; small-domain experiment, not cross-disciplinary validation.",
+      "code_url": null,
+      "data_url": null,
+      "id": "p-large-language-models-as-peer-reviewers-prompt-s-7baa99",
+      "verified_on": "2026-12-02",
+      "tags": [
+        "evaluation",
+        "reliability"
+      ],
+      "section": "reliability"
+    },
+    {
+      "title": "Bias and Reliability of AI-Based Peer Review: A Comparative Study of ChatGPT and Claude Evaluating Scientific Abstracts",
+      "year": 2026,
+      "venue": "Journal of General Internal Medicine",
+      "publication_type": "journal",
+      "url": "https://link.springer.com/article/10.1007/s11606-026-10806-8",
+      "doi": "10.1007/s11606-026-10806-8",
+      "arxiv_id": null,
+      "category": "evaluation",
+      "subcategory": "reliability",
+      "summary_en": "Varies fictional author identities and repeats ratings of 50 medical abstracts to examine identity effects and reproducibility.",
+      "summary_zh": "替换虚构作者身份并重复评价 50 篇医学摘要，检验身份效应和评分可重复性。",
+      "source_urls": [
+        "https://link.springer.com/article/10.1007/s11606-026-10806-8"
+      ],
+      "verification_note": "Publisher abstract and methods inspected; two repetitions per identity/model; not preregistered; model UI defaults were used.",
+      "code_url": null,
+      "data_url": null,
+      "id": "p-bias-and-reliability-of-ai-based-peer-review-a-c-53ed22",
+      "verified_on": "2026-12-02",
+      "tags": [
+        "evaluation",
+        "reliability"
+      ],
+      "section": "reliability"
+    },
+    {
+      "title": "A Dataset of Peer Reviews (PeerRead): Collection, Insights and NLP Applications",
+      "year": 2018,
+      "venue": "NAACL-HLT",
+      "publication_type": "conference",
+      "url": "https://aclanthology.org/N18-1149/",
+      "doi": "10.18653/v1/N18-1149",
+      "arxiv_id": null,
+      "category": "evaluation",
+      "subcategory": "benchmarks",
+      "summary_en": "Provides paper drafts, acceptance decisions, and expert reviews for studying computational approaches to peer review.",
+      "summary_zh": "提供论文初稿、录用决定和专家评审，为计算方法研究同行评审提供基础数据。",
+      "source_urls": [
+        "https://aclanthology.org/N18-1149/",
+        "https://github.com/allenai/PeerRead"
+      ],
+      "verification_note": "Metadata and abstract checked against the primary publication or author preprint; not a full-text systematic review.",
+      "code_url": "https://github.com/allenai/PeerRead",
+      "data_url": "https://github.com/allenai/PeerRead",
+      "id": "p-a-dataset-of-peer-reviews-peerread-collection-in-8a6090",
+      "verified_on": "2026-12-02",
+      "tags": [
+        "evaluation",
+        "benchmarks"
+      ],
+      "section": "benchmarks"
+    },
+    {
+      "title": "NLPeer: A Unified Resource for the Computational Study of Peer Review",
+      "year": 2023,
+      "venue": "ACL",
+      "publication_type": "conference",
+      "url": "https://aclanthology.org/2023.acl-long.277/",
+      "doi": "10.18653/v1/2023.acl-long.277",
+      "arxiv_id": null,
+      "category": "evaluation",
+      "subcategory": "benchmarks",
+      "summary_en": "Combines papers and reviews across venues with structured text, metadata and version information.",
+      "summary_zh": "整合不同发表渠道的论文与评审，并提供结构化文本、元数据和版本信息。",
+      "source_urls": [
+        "https://aclanthology.org/2023.acl-long.277/",
+        "https://github.com/UKPLab/nlpeer"
+      ],
+      "verification_note": "Metadata and abstract checked against the primary publication or author preprint; not a full-text systematic review.",
+      "code_url": "https://github.com/UKPLab/nlpeer",
+      "data_url": null,
+      "id": "p-nlpeer-a-unified-resource-for-the-computational-58f8bd",
+      "verified_on": "2026-12-02",
+      "tags": [
+        "evaluation",
+        "benchmarks"
+      ],
+      "section": "benchmarks"
+    },
+    {
+      "title": "CLAIMCHECK: How Grounded are LLM Critiques of Scientific Papers?",
+      "year": 2025,
+      "venue": "Findings of EMNLP",
+      "publication_type": "conference",
+      "url": "https://aclanthology.org/2025.findings-emnlp.1185/",
+      "doi": "10.18653/v1/2025.findings-emnlp.1185",
+      "arxiv_id": null,
+      "category": "evaluation",
+      "subcategory": "benchmarks",
+      "summary_en": "Links expert-annotated review weaknesses to the claims they challenge, testing whether model criticism is grounded in the paper.",
+      "summary_zh": "将专家标注的评审缺陷与所质疑的论文主张关联，检验模型批评是否有论文证据支撑。",
+      "source_urls": [
+        "https://aclanthology.org/2025.findings-emnlp.1185/"
+      ],
+      "verification_note": "Metadata and abstract checked against the primary publication or author preprint; not a full-text systematic review.",
+      "code_url": null,
+      "data_url": null,
+      "id": "p-claimcheck-how-grounded-are-llm-critiques-of-sci-4d4bac",
+      "verified_on": "2026-12-02",
+      "tags": [
+        "evaluation",
+        "benchmarks",
+        "evidence"
+      ],
+      "section": "evidence"
+    },
+    {
+      "title": "Can AI Be a Good Peer Reviewer? A Survey of Peer Review Process, Evaluation, and the Future",
+      "year": 2026,
+      "venue": "ACL",
+      "publication_type": "review",
+      "url": "https://aclanthology.org/2026.acl-long.1504/",
+      "doi": "10.18653/v1/2026.acl-long.1504",
+      "arxiv_id": null,
+      "category": "evaluation",
+      "subcategory": "peer-review",
+      "summary_en": "Reviews methods and evaluation designs across review generation, rebuttals, meta-reviews, and manuscript revision.",
+      "summary_zh": "梳理评审生成、作者回复、元评审与论文修改中的方法、数据和评价设计。",
+      "source_urls": [
+        "https://aclanthology.org/2026.acl-long.1504/"
+      ],
+      "verification_note": "Metadata and abstract checked against the primary publication or author preprint; not a full-text systematic review.",
+      "code_url": null,
+      "data_url": null,
+      "id": "p-can-ai-be-a-good-peer-reviewer-a-survey-of-peer-af9406",
+      "verified_on": "2026-12-02",
+      "tags": [
+        "evaluation",
+        "peer-review"
+      ],
+      "section": "peer-review"
+    },
+    {
+      "title": "ReviewBench: An Extensible Framework for Benchmarking Human and AI Manuscript Review",
+      "year": 2026,
+      "venue": "bioRxiv",
+      "publication_type": "preprint",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.04.17.719279v1",
+      "doi": "10.64898/2026.04.17.719279",
+      "arxiv_id": null,
+      "category": "evaluation",
+      "subcategory": "benchmarks",
+      "summary_en": "Offers a cross-venue framework for comparing review structure, claim alignment, impact, and types of criticism.",
+      "summary_zh": "提供跨发表渠道的比较框架，分析评审结构、与论文主张的对应、影响及批评类型。",
+      "source_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.04.17.719279v1",
+        "https://github.com/researchbites/reviewbench"
+      ],
+      "verification_note": "bioRxiv indexed original abstract and metadata checked; direct fetch failed; authors disclose affiliation with a reviewed system provider. Distinct from ReviewGrounder ReviewBench.",
+      "code_url": "https://github.com/researchbites/reviewbench",
+      "data_url": "https://github.com/researchbites/reviewbench",
+      "id": "p-reviewbench-an-extensible-framework-for-benchmar-001fd3",
+      "verified_on": "2026-12-02",
+      "tags": [
+        "evaluation",
+        "benchmarks"
+      ],
+      "section": "benchmarks"
+    },
+    {
+      "title": "The Scientific Research Taste Benchmark (SciTaste-Bench): A Multi-Disciplinary Benchmark for Assessing Large Language Models' Judgment of Research Taste in Scientific Papers",
+      "year": 2026,
+      "venue": "arXiv",
+      "publication_type": "preprint",
+      "url": "https://arxiv.org/abs/2610.28653",
+      "doi": null,
+      "arxiv_id": "2610.28653",
+      "category": "evaluation",
+      "subcategory": "benchmarks",
+      "summary_en": "Tests research-value judgments across six fields against a composite of bibliometric indicators, without independent expert labels.",
+      "summary_zh": "以六个学科的论文检验研究价值判断，参照科学计量综合分数，尚无独立专家标签。",
+      "source_urls": [
+        "https://arxiv.org/abs/2610.28653",
+        "https://arxiv.org/html/2610.28653v1",
+        "https://huggingface.co/datasets/skylenage/SciTaste-benchmark"
+      ],
+      "verification_note": "Primary abstract, limitations, and author dataset card checked. The seven-dimensional Academic Taste Index includes disruption, citations, novelty and other signals; its weights are learned on quantum-physics papers and transferred across fields. Authors call this gold-standard, but human-expert annotations are explicitly future work; agreement is not independent validation of scientific value.",
+      "code_url": "https://huggingface.co/datasets/skylenage/SciTaste-benchmark",
+      "data_url": "https://huggingface.co/datasets/skylenage/SciTaste-benchmark",
+      "id": "p-the-scientific-research-taste-benchmark-scitaste-6fefe1",
+      "verified_on": "2026-12-02",
+      "tags": [
+        "evaluation",
+        "benchmarks"
+      ],
+      "section": "benchmarks"
+    },
+    {
+      "title": "Domain agnostic features for robust novelty assessment of scientific publication",
+      "year": 2026,
+      "venue": "Scientometrics",
+      "publication_type": "journal",
+      "url": "https://link.springer.com/article/10.1007/s11192-026-05687-x",
+      "doi": "10.1007/s11192-026-05687-x",
+      "arxiv_id": null,
+      "category": "evaluation",
+      "subcategory": "novelty",
+      "summary_en": "Uses token-loss patterns and temporal new-versus-old labels across three STEM fields, while testing robustness to paraphrasing.",
+      "summary_zh": "利用词元损失模式和时间新旧标签研究三个 STEM 学科的论文新颖性，并检验改写后的稳定性。",
+      "source_urls": [
+        "https://link.springer.com/article/10.1007/s11192-026-05687-x"
+      ],
+      "verification_note": "Publisher metadata, methods, labels and limitations checked; published 11 July 2026. Labels use temporal exposure relative to model training, not independent expert originality judgments. The paper explicitly acknowledges this proxy and absence of true negative novelty examples.",
+      "code_url": null,
+      "data_url": null,
+      "id": "p-domain-agnostic-features-for-robust-novelty-asse-aca9a5",
+      "verified_on": "2026-12-02",
+      "tags": [
+        "evaluation",
+        "novelty"
+      ],
+      "section": "novelty"
+    },
+    {
+      "title": "Author metadata affects Large Language Model scores in scientific peer review",
+      "year": 2026,
+      "venue": "Discover Artificial Intelligence",
+      "publication_type": "journal",
+      "url": "https://link.springer.com/article/10.1007/s44163-026-02268-y",
+      "doi": "10.1007/s44163-026-02268-y",
+      "arxiv_id": null,
+      "category": "evaluation",
+      "subcategory": "reliability",
+      "summary_en": "Holds 80 manuscripts fixed while varying author identities, institutions, and citation profiles to measure changes in scores and shortlists.",
+      "summary_zh": "固定 80 篇论文内容，改变作者身份、机构和引文履历，测量评分及候选名单的变化。",
+      "source_urls": [
+        "https://link.springer.com/article/10.1007/s44163-026-02268-y",
+        "https://github.com/rospocher/contextual-bias-in-llm-manuscript-evaluation/"
+      ],
+      "verification_note": "Publisher abstract, methods, limitations, publication date and linked author repository checked; published 8 October 2026. Six evaluators, four domains, controlled corresponding-author profiles; metadata sensitivity is distinct from human-review agreement.",
+      "code_url": "https://github.com/rospocher/contextual-bias-in-llm-manuscript-evaluation",
+      "data_url": "https://github.com/rospocher/contextual-bias-in-llm-manuscript-evaluation",
+      "id": "p-author-metadata-affects-large-language-model-sco-7f62d6",
+      "verified_on": "2026-12-02",
+      "tags": [
+        "evaluation",
+        "reliability"
+      ],
+      "section": "reliability"
+    },
+    {
+      "title": "Affiliation Bias in Peer Review of Abstracts by a Large Language Model",
+      "year": 2024,
+      "venue": "JAMA",
+      "publication_type": "journal",
+      "url": "https://jamanetwork.com/journals/jama/fullarticle/2813511",
+      "doi": "10.1001/jama.2023.24641",
+      "arxiv_id": null,
+      "category": "evaluation",
+      "subcategory": "reliability",
+      "summary_en": "Varies affiliations on 30 medical abstracts; a [subsequent reanalysis](https://pmc.ncbi.nlm.nih.gov/articles/PMC12004078/) questions the significance of its small acceptance-rate differences.",
+      "summary_zh": "在 30 篇医学摘要上替换机构信息；[后续重分析](https://pmc.ncbi.nlm.nih.gov/articles/PMC12004078/)质疑其较小录用率差异的统计显著性。",
+      "source_urls": [
+        "https://jamanetwork.com/journals/jama/fullarticle/2813511",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10753437/",
+        "https://pubmed.ncbi.nlm.nih.gov/38150261/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12004078/"
+      ],
+      "verification_note": "JAMA metadata and indexed primary full text checked. Published online 27 December 2023; final issue is JAMA 2024, 331(3):252–253. Thirty abstracts, 250 repeats per abstract-affiliation condition. Indexed primary correspondence Affiliation Bias in Peer Review of Abstracts reports that hierarchical reanalysis accounting for correlated repeated outputs makes the mid-vs-top-tier comparison nonsignificant (P=.28); do not present the original P-values as settled evidence.",
+      "code_url": null,
+      "data_url": null,
+      "id": "p-affiliation-bias-in-peer-review-of-abstracts-by-8a19f7",
+      "verified_on": "2026-12-02",
+      "tags": [
+        "evaluation",
+        "reliability"
+      ],
+      "section": "reliability"
+    },
+    {
+      "title": "Is LLM a Reliable Reviewer? A Comprehensive Evaluation of LLM on Automatic Paper Reviewing Tasks",
+      "year": 2024,
+      "venue": "LREC-COLING",
+      "publication_type": "conference",
+      "url": "https://aclanthology.org/2024.lrec-main.816/",
+      "doi": null,
+      "arxiv_id": null,
+      "category": "evaluation",
+      "subcategory": "reliability",
+      "summary_en": "Evaluates score prediction and review generation, adding 197 review–revision questions that test whether models understand concrete criticisms.",
+      "summary_zh": "评测评分预测与评审生成，并加入 197 道评审—修改问题，检验模型是否理解具体批评。",
+      "source_urls": [
+        "https://aclanthology.org/2024.lrec-main.816/"
+      ],
+      "verification_note": "Official proceedings metadata and abstract checked. The ACL Anthology entry lists no DOI, so none is inferred from its Anthology identifier; tests GPT-3.5 and GPT-4, with limitations in long-paper processing and critical feedback.",
+      "code_url": null,
+      "data_url": null,
+      "id": "p-is-llm-a-reliable-reviewer-a-comprehensive-evalu-a49a0f",
+      "verified_on": "2026-12-02",
+      "tags": [
+        "evaluation",
+        "reliability"
+      ],
+      "section": "reliability"
+    },
+    {
+      "title": "Fact or Fiction: Verifying Scientific Claims",
+      "year": 2020,
+      "venue": "EMNLP",
+      "publication_type": "conference",
+      "url": "https://aclanthology.org/2020.emnlp-main.609/",
+      "doi": "10.18653/v1/2020.emnlp-main.609",
+      "arxiv_id": null,
+      "category": "evaluation",
+      "subcategory": "evidence",
+      "summary_en": "Introduces SciFact, pairing expert-written scientific claims with abstracts and evidence spans that support or refute them.",
+      "summary_zh": "提出 SciFact，将专家撰写的科学论断与支持或反驳它们的摘要及证据片段对应起来。",
+      "source_urls": [
+        "https://aclanthology.org/2020.emnlp-main.609/",
+        "https://github.com/allenai/scifact"
+      ],
+      "verification_note": "Official EMNLP proceedings metadata and abstract checked. Claim-evidence entailment is distinct from independently establishing the truth or research quality of the underlying study.",
+      "code_url": "https://github.com/allenai/scifact",
+      "data_url": "https://github.com/allenai/scifact",
+      "verified_on": "2026-12-02",
+      "id": "p-fact-or-fiction-verifying-scientific-claims-c2d8cb",
+      "tags": [
+        "evaluation",
+        "evidence"
+      ],
+      "section": "evidence"
+    },
+    {
+      "title": "SciFact-Open: Towards open-domain scientific claim verification",
+      "year": 2022,
+      "venue": "Findings of EMNLP",
+      "publication_type": "conference",
+      "url": "https://aclanthology.org/2022.findings-emnlp.347/",
+      "doi": "10.18653/v1/2022.findings-emnlp.347",
+      "arxiv_id": null,
+      "category": "evaluation",
+      "subcategory": "evidence",
+      "summary_en": "Tests scientific claim verification against 500,000 abstracts, exposing retrieval and generalization problems hidden by smaller evidence collections.",
+      "summary_zh": "在 50 万篇摘要中检验科学论断核查，揭示小规模证据库难以呈现的检索与泛化问题。",
+      "source_urls": [
+        "https://aclanthology.org/2022.findings-emnlp.347/",
+        "https://github.com/dwadden/scifact-open"
+      ],
+      "verification_note": "Official proceedings metadata and abstract checked. Evidence labels are collected through pooled system predictions, not exhaustive annotation of the whole corpus.",
+      "code_url": "https://github.com/dwadden/scifact-open",
+      "data_url": "https://github.com/dwadden/scifact-open",
+      "verified_on": "2026-12-02",
+      "id": "p-scifact-open-towards-open-domain-scientific-clai-87943a",
+      "tags": [
+        "evaluation",
+        "evidence"
+      ],
+      "section": "evidence"
+    },
+    {
+      "title": "Can AI Validate Science? Benchmarking LLMs on Claim →Evidence Reasoning in AI Papers",
+      "year": 2025,
+      "venue": "IJCNLP–AACL",
+      "publication_type": "conference",
+      "url": "https://aclanthology.org/2025.ijcnlp-long.127/",
+      "doi": "10.18653/v1/2025.ijcnlp-long.127",
+      "arxiv_id": null,
+      "category": "evaluation",
+      "subcategory": "evidence",
+      "summary_en": "Introduces CLAIM-BENCH to test whether models can identify scientific claims and connect them to supporting evidence distributed across a paper.",
+      "summary_zh": "提出 CLAIM-BENCH，检验模型能否识别论文中的科学论断，并将其与分散在全文中的支持证据对应起来。",
+      "source_urls": [
+        "https://aclanthology.org/2025.ijcnlp-long.127/"
+      ],
+      "verification_note": "Official December 2025 proceedings metadata and abstract checked. More than 300 claim-evidence pairs; this evaluates scientific argument comprehension, not direct experimental replication.",
+      "code_url": null,
+      "data_url": null,
+      "verified_on": "2026-12-02",
+      "id": "p-can-ai-validate-science-benchmarking-llms-on-cla-442d60",
+      "tags": [
+        "evaluation",
+        "evidence"
+      ],
+      "section": "evidence"
+    },
+    {
+      "title": "PaperAudit-Bench: Benchmarking Error Detection in Research Papers for Critical Automated Peer Review",
+      "year": 2026,
+      "venue": "EMNLP",
+      "publication_type": "conference",
+      "url": "https://aclanthology.org/2026.emnlp-main.474/",
+      "doi": "10.18653/2026.emnlp-main.474",
+      "arxiv_id": null,
+      "category": "evaluation",
+      "subcategory": "evidence",
+      "summary_en": "Inserts controlled scientific errors into 220 AI/ML papers to test error detection and whether manuscript-grounded evidence improves automated reviews.",
+      "summary_zh": "在 220 篇 AI/ML 论文中加入受控错误，检验模型找错的能力，以及基于原文证据的分析能否改进自动评审。",
+      "source_urls": [
+        "https://aclanthology.org/2026.emnlp-main.474/",
+        "https://github.com/TU2021/PaperAudit"
+      ],
+      "verification_note": "Official October 2026 proceedings metadata and abstract checked. Primary benchmark contains synthetic errors; a PubPeer transfer study is supplementary. The DOI shown by ACL lacks the /v1/ segment and is transcribed exactly.",
+      "code_url": "https://github.com/TU2021/PaperAudit",
+      "data_url": "https://github.com/TU2021/PaperAudit",
+      "verified_on": "2026-12-02",
+      "id": "p-paperaudit-bench-benchmarking-error-detection-in-3a628c",
+      "tags": [
+        "evaluation",
+        "evidence"
+      ],
+      "section": "evidence"
+    },
+    {
+      "title": "SemNovel - A new approach to detecting semantic novelty of biomedical publications using embeddings of large language models",
+      "year": 2025,
+      "venue": "Journal of Biomedical Informatics",
+      "publication_type": "journal",
+      "url": "https://doi.org/10.1016/j.jbi.2025.104952",
+      "doi": "10.1016/j.jbi.2025.104952",
+      "arxiv_id": null,
+      "category": "evaluation",
+      "subcategory": "novelty",
+      "summary_en": "Measures distance from prior biomedical literature in an embedding space and examines its association with later citations and landmark discoveries.",
+      "summary_zh": "以嵌入空间中论文与既有生物医学文献的距离衡量语义新颖性，并考察其与后续引文及标志性发现的关系。",
+      "source_urls": [
+        "https://doi.org/10.1016/j.jbi.2025.104952",
+        "https://pubmed.ncbi.nlm.nih.gov/41242670/"
+      ],
+      "verification_note": "Original abstract and bibliographic metadata checked through PubMed. Published online 14 November 2025; December 2025 issue. Citation association and Nobel-paper comparisons do not provide independent expert novelty labels for every article.",
+      "code_url": null,
+      "data_url": null,
+      "verified_on": "2026-12-02",
+      "id": "p-semnovel-a-new-approach-to-detecting-semantic-no-bc3406",
+      "tags": [
+        "evaluation",
+        "novelty"
+      ],
+      "section": "novelty"
+    },
+    {
+      "title": "Measuring novelty in science with word embedding",
+      "year": 2021,
+      "venue": "PLOS ONE",
+      "publication_type": "journal",
+      "url": "https://doi.org/10.1371/journal.pone.0254034",
+      "doi": "10.1371/journal.pone.0254034",
+      "arxiv_id": null,
+      "category": "evaluation",
+      "subcategory": "novelty",
+      "summary_en": "Measures recombinant novelty from semantic distances between cited references and validates the measure against researcher self-reports and later citations.",
+      "summary_zh": "根据参考文献之间的语义距离测量组合新颖性，并与研究者自评和后续引文进行比较。",
+      "source_urls": [
+        "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0254034",
+        "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0341474"
+      ],
+      "verification_note": "Publisher full text and metadata checked. The 30 January 2026 correction restores Table 4 cells omitted during production; it is not a retraction or a change to the study design. Survey ratings are researcher self-reports.",
+      "code_url": "https://github.com/DeyunYinWIPO/Novelty/",
+      "data_url": null,
+      "verified_on": "2026-12-02",
+      "id": "p-measuring-novelty-in-science-with-word-embedding-e0a2a6",
+      "tags": [
+        "evaluation",
+        "novelty"
+      ],
+      "section": "novelty"
+    },
+    {
+      "title": "Measuring the novelty of scientific publications: A fastText and local outlier factor approach",
+      "year": 2023,
+      "venue": "Journal of Informetrics",
+      "publication_type": "journal",
+      "url": "https://doi.org/10.1016/j.joi.2023.101450",
+      "doi": "10.1016/j.joi.2023.101450",
+      "arxiv_id": null,
+      "category": "evaluation",
+      "subcategory": "novelty",
+      "summary_en": "Combines title embeddings with local outlier detection and compares the resulting novelty scores with Faculty Opinions tags in a biomedical journal.",
+      "summary_zh": "结合标题嵌入与局部异常检测计算新颖性，并在一本生物医学期刊中与 Faculty Opinions 的专家标签比较。",
+      "source_urls": [
+        "https://www.sciencedirect.com/science/article/pii/S1751157723000755",
+        "https://doi.org/10.1016/j.joi.2023.101450"
+      ],
+      "verification_note": "Publisher-indexed abstract, metadata and methods checked. Journal of Informetrics 17(4), November 2023, 101450. Validation is a single-journal case study of 15,653 papers, not a cross-disciplinary gold standard.",
+      "code_url": null,
+      "data_url": null,
+      "verified_on": "2026-12-02",
+      "id": "p-measuring-the-novelty-of-scientific-publications-d08a57",
+      "tags": [
+        "evaluation",
+        "novelty"
+      ],
+      "section": "novelty"
+    },
+    {
+      "title": "Identify novel elements of knowledge with word embedding",
+      "year": 2023,
+      "venue": "PLOS ONE",
+      "publication_type": "journal",
+      "url": "https://doi.org/10.1371/journal.pone.0284567",
+      "doi": "10.1371/journal.pone.0284567",
+      "arxiv_id": null,
+      "category": "evaluation",
+      "subcategory": "novelty",
+      "summary_en": "Distinguishes new knowledge elements from new combinations, validating an embedding-based measure against novelty self-reports from 800 scientists.",
+      "summary_zh": "区分新知识元素与知识的新组合，并用 800 位研究者的新颖性自评检验基于词嵌入的测度。",
+      "source_urls": [
+        "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0284567"
+      ],
+      "verification_note": "Publisher metadata, abstract and methods checked. Validation uses researcher self-reports across fields; it should not be relabeled independent blind expert judgment.",
+      "code_url": null,
+      "data_url": null,
+      "verified_on": "2026-12-02",
+      "id": "p-identify-novel-elements-of-knowledge-with-word-e-f7f2ce",
+      "tags": [
+        "evaluation",
+        "novelty"
+      ],
+      "section": "novelty"
+    },
+    {
+      "title": "Combination of research questions and methods: A new measurement of scientific novelty",
+      "year": 2022,
+      "venue": "Journal of Informetrics",
+      "publication_type": "journal",
+      "url": "https://doi.org/10.1016/j.joi.2022.101282",
+      "doi": "10.1016/j.joi.2022.101282",
+      "arxiv_id": null,
+      "category": "evaluation",
+      "subcategory": "novelty",
+      "summary_en": "Measures novelty through combinations of research questions and methods, using their age, frequency and semantic similarity.",
+      "summary_zh": "从研究问题与方法的组合入手，结合术语的年龄、频率和语义相似性测量论文新颖性。",
+      "source_urls": [
+        "https://www.sciencedirect.com/science/article/pii/S1751157722000347",
+        "https://doi.org/10.1016/j.joi.2022.101282"
+      ],
+      "verification_note": "Publisher-indexed metadata and abstract checked; direct fetch was unavailable. Journal of Informetrics 16(2), May 2022, 101282. Validation uses ACM Digital Library case studies and statistical analyses.",
+      "code_url": null,
+      "data_url": null,
+      "verified_on": "2026-12-02",
+      "id": "p-combination-of-research-questions-and-methods-a-916ea6",
+      "tags": [
+        "evaluation",
+        "novelty"
+      ],
+      "section": "novelty"
+    },
+    {
+      "title": "Old Ideas, Novel Problems: The Instability of LLM-Based Novelty Evaluation",
+      "year": 2026,
+      "venue": "arXiv",
+      "publication_type": "preprint",
+      "url": "https://arxiv.org/abs/2610.02022",
+      "doi": null,
+      "arxiv_id": "2610.02022",
+      "category": "evaluation",
+      "subcategory": "novelty",
+      "summary_en": "Shows how prompts, retrieval and evaluation format alter novelty judgments, using reviewer-derived labels and a separate, weakly labeled set of generated ideas.",
+      "summary_zh": "检验提示、检索与评价形式如何改变新颖性判断，分别使用从评审提取的标签和带弱标签的生成想法进行比较。",
+      "source_urls": [
+        "https://arxiv.org/abs/2610.02022",
+        "https://arxiv.org/html/2610.02022v3",
+        "https://huggingface.co/blog/allenai/novelty-bench"
+      ],
+      "verification_note": "arXiv metadata, abstract and limitations checked. v1 1 October 2026, v3 26 October 2026. Human-only labels come from unanimous novelty signals in extreme-scoring ICLR 2026 papers; Human+Generated labels are assumptions, with a limited 30-pair expert check. No formal venue verified.",
+      "code_url": "https://github.com/allenai/novelty-eval",
+      "data_url": "https://huggingface.co/datasets/allenai/novelty-judge-bench",
+      "verified_on": "2026-12-02",
+      "id": "p-old-ideas-novel-problems-the-instability-of-llm-0ba53e",
+      "tags": [
+        "evaluation",
+        "novelty"
+      ],
+      "section": "novelty"
+    },
+    {
+      "title": "A discipline-wide investigation of the replicability of Psychology papers over the past two decades",
+      "year": 2023,
+      "venue": "PNAS",
+      "publication_type": "journal",
+      "url": "https://doi.org/10.1073/pnas.2208863120",
+      "doi": "10.1073/pnas.2208863120",
+      "arxiv_id": null,
+      "category": "evaluation",
+      "subcategory": "quality",
+      "summary_en": "Applies a text-based model to estimate replication probabilities across psychology; its discipline-wide inferences prompted debate about training data and generalization.",
+      "summary_zh": "将文本模型用于估计心理学论文的复现概率，其对心理学各分支的推断引发了关于训练数据与泛化能力的讨论。",
+      "source_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/36716367/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9963456/",
+        "https://doi.org/10.1073/pnas.2307596120",
+        "https://doi.org/10.1073/pnas.2308195120"
+      ],
+      "verification_note": "Original article abstract and metadata checked through PubMed and author institutional repository. These are predicted replication probabilities, not observed replication outcomes for the full corpus. Related critique by Crockett et al. and authors reply linked for context.",
+      "code_url": null,
+      "data_url": null,
+      "verified_on": "2026-12-02",
+      "id": "p-a-discipline-wide-investigation-of-the-replicabi-aee186",
+      "tags": [
+        "evaluation",
+        "quality"
+      ],
+      "section": "quality"
+    },
+    {
+      "title": "The limitations of machine learning models for predicting scientific replicability",
+      "year": 2023,
+      "venue": "PNAS",
+      "publication_type": "perspective",
+      "url": "https://doi.org/10.1073/pnas.2307596120",
+      "doi": "10.1073/pnas.2307596120",
+      "arxiv_id": null,
+      "category": "evaluation",
+      "subcategory": "quality",
+      "summary_en": "Questions discipline-wide replication forecasts trained on small, selective datasets, focusing on representativeness, statistical reporting and prediction validity.",
+      "summary_zh": "讨论以小规模、选择性样本训练的模型能否推断整个学科的可复现性，指出代表性、统计报告和预测效度问题。",
+      "source_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/37549293/",
+        "https://static1.squarespace.com/static/538ca3ade4b090f9ef331978/t/64d9a1f0be73a555a8ef3fa5/1691984368912/pnas.2307596120.pdf",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10433270/"
+      ],
+      "verification_note": "PNAS Letter, 15 August 2023 issue, online 7 August. Metadata checked through PubMed; text checked in author-hosted original PDF. Critiques Youyou et al. 2023; authors reply is 10.1073/pnas.2308195120. Classified as perspective to distinguish from a new empirical validation.",
+      "code_url": null,
+      "data_url": null,
+      "verified_on": "2026-12-02",
+      "id": "p-the-limitations-of-machine-learning-models-for-p-e0ca6f",
+      "tags": [
+        "evaluation",
+        "quality"
+      ],
+      "section": "quality"
+    },
+    {
+      "title": "Innovations in machine assessment of replicability",
+      "year": 2026,
+      "venue": "MetaArXiv",
+      "publication_type": "preprint",
+      "url": "https://osf.io/preprints/metaarxiv/bdmte_v1",
+      "doi": null,
+      "arxiv_id": null,
+      "category": "evaluation",
+      "subcategory": "quality",
+      "summary_en": "Compares three automated approaches to replication assessment in SCORE, finding some alignment with human forecasts but little discrimination of replication outcomes.",
+      "summary_zh": "比较 SCORE 项目中的三种自动复现评价方法，发现它们与人工预测有一定一致性，却难以区分实际复现结果。",
+      "source_urls": [
+        "https://osf.io/preprints/metaarxiv/bdmte_v1",
+        "https://www.cos.io/score-evidence",
+        "https://www.isi.edu/results/publications/64348/innovations-in-machine-assessment-of-replicability/"
+      ],
+      "verification_note": "Original abstract and authors checked on USC Information Sciences Institute author-institution page; year, title, preprint status and canonical OSF URL confirmed by Center for Open Science SCORE evidence page. OSF direct fetch unavailable. Distinguishes predicting human judgments from predicting actual outcomes; no journal publication verified.",
+      "code_url": null,
+      "data_url": null,
+      "verified_on": "2026-12-02",
+      "id": "p-innovations-in-machine-assessment-of-replicabili-ca82d3",
+      "tags": [
+        "evaluation",
+        "quality"
+      ],
+      "section": "quality"
+    },
+    {
+      "title": "Human-AI Collaboration for Estimating Scientific Replicability",
+      "year": 2026,
+      "venue": "HHAI",
+      "publication_type": "conference",
+      "url": "https://doi.org/10.3233/FAIA260502",
+      "doi": "10.3233/FAIA260502",
+      "arxiv_id": null,
+      "category": "evaluation",
+      "subcategory": "quality",
+      "summary_en": "Tests prediction markets where people and trained algorithmic agents jointly forecast replication outcomes, comparing hybrid, human-only and artificial-only markets.",
+      "summary_zh": "让研究者与受训算法智能体在预测市场中共同判断复现结果，比较人机协作、纯人工与纯算法市场的表现。",
+      "source_urls": [
+        "https://journals.sagepub.com/doi/10.3233/FAIA260502"
+      ],
+      "verification_note": "Publisher full text, metadata and abstract checked. Conference proceedings HHAI 2026, online 19 August 2026. Algorithmic agents are trained on replication outcomes; do not call them LLM agents. Reported hybrid advantage is mainly versus artificial-only markets and varies by discipline.",
+      "code_url": null,
+      "data_url": null,
+      "verified_on": "2026-12-02",
+      "id": "p-human-ai-collaboration-for-estimating-scientific-63969a",
+      "tags": [
+        "evaluation",
+        "quality"
+      ],
+      "section": "quality"
+    },
+    {
+      "title": "Generative AI bias against scientific novelty: a cautionary tale from a small-sample evaluation of research proposals",
+      "year": 2026,
+      "venue": "Scientometrics",
+      "publication_type": "journal",
+      "url": "https://doi.org/10.1007/s11192-026-05792-x",
+      "doi": "10.1007/s11192-026-05792-x",
+      "arxiv_id": null,
+      "category": "evaluation",
+      "subcategory": "reliability",
+      "summary_en": "Compares GPT-4o rankings with expert scores and funding decisions for 139 proposals, finding that disagreement concentrates on proposals experts rate as more novel.",
+      "summary_zh": "比较 GPT-4o 对 139 份申请书的排序与专家评分、资助决定，发现分歧更多出现在专家认为较新颖的申请上。",
+      "source_urls": [
+        "https://link.springer.com/article/10.1007/s11192-026-05792-x"
+      ],
+      "verification_note": "Publisher abstract and study design checked. Published 27 August 2026. Austrian Science Fund proposals from 2021 in four fields. Small sample and observational disagreement analysis; cannot identify why the model differs or prove a general causal bias against novelty.",
+      "code_url": null,
+      "data_url": null,
+      "verified_on": "2026-12-02",
+      "id": "p-generative-ai-bias-against-scientific-novelty-a-0f1ee4",
+      "tags": [
+        "evaluation",
+        "reliability"
+      ],
+      "section": "reliability"
+    },
+    {
+      "title": "Structural Scaffolds for Citation Intent Classification in Scientific Publications",
+      "year": 2019,
+      "venue": "NAACL-HLT",
+      "publication_type": "conference",
+      "url": "https://aclanthology.org/N19-1361/",
+      "doi": "10.18653/v1/N19-1361",
+      "arxiv_id": null,
+      "category": "methods",
+      "subcategory": "citations",
+      "summary_en": "Introduces SciCite and a model that uses paper structure to distinguish the purposes of citations.",
+      "summary_zh": "提出 SciCite 数据集，利用论文结构识别引用是提供背景、使用方法还是比较结果。",
+      "source_urls": [
+        "https://aclanthology.org/N19-1361/"
+      ],
+      "verification_note": "Title, bibliographic information and summary checked against the primary abstract or publisher page; this is not a replication of the study.",
+      "code_url": "https://github.com/allenai/scicite",
+      "data_url": "https://github.com/allenai/scicite",
+      "id": "p-structural-scaffolds-for-citation-intent-classif-981d74",
+      "verified_on": "2026-12-02",
+      "tags": [
+        "methods",
+        "citations",
+        "evidence"
+      ],
+      "section": "evidence"
+    },
+    {
+      "title": "scite: A smart citation index that displays the context of citations and classifies their intent using deep learning",
+      "year": 2021,
+      "venue": "Quantitative Science Studies",
+      "publication_type": "journal",
+      "url": "https://doi.org/10.1162/qss_a_00146",
+      "doi": "10.1162/qss_a_00146",
+      "arxiv_id": null,
+      "category": "methods",
+      "subcategory": "citations",
+      "summary_en": "Describes a citation index that classifies statements as supporting, contrasting or mentioning earlier work.",
+      "summary_zh": "介绍结合引文语境和深度学习的索引，区分引文是提供支持证据、相反证据，还是仅提及前人研究。",
+      "source_urls": [
+        "https://doi.org/10.1162/qss_a_00146"
+      ],
+      "verification_note": "Title, bibliographic information and summary checked against the primary abstract or publisher page; this is not a replication of the study.",
+      "code_url": null,
+      "data_url": null,
+      "id": "p-scite-a-smart-citation-index-that-displays-the-c-3ec400",
+      "verified_on": "2026-12-02",
+      "tags": [
+        "methods",
+        "citations",
+        "evidence"
+      ],
+      "section": "evidence"
+    },
+    {
+      "title": "Large Language Models for Citation Function Classification",
+      "year": 2026,
+      "venue": "LREC",
+      "publication_type": "conference",
+      "url": "https://aclanthology.org/2026.lrec-1.191/",
+      "doi": "10.63317/4sb25z5kxz3q",
+      "arxiv_id": "2607.17738",
+      "category": "methods",
+      "subcategory": "citations",
+      "summary_en": "Compares prompting and fine-tuning for citation-function classification and introduces the AC3 annotation scheme.",
+      "summary_zh": "比较提示与微调在引文功能分类中的表现，并提出细分评价立场的 AC3 标注体系。",
+      "source_urls": [
+        "https://aclanthology.org/2026.lrec-1.191/"
+      ],
+      "verification_note": "Title, bibliographic information and summary checked against the primary abstract or publisher page; this is not a replication of the study.",
+      "code_url": null,
+      "data_url": null,
+      "id": "p-large-language-models-for-citation-function-clas-e18b76",
+      "verified_on": "2026-12-02",
+      "tags": [
+        "methods",
+        "citations",
+        "evidence"
+      ],
+      "section": "evidence"
+    },
+    {
+      "title": "ClaimFlow: Tracing the Evolution of Scientific Claims in NLP",
+      "year": 2026,
+      "venue": "EMNLP",
+      "publication_type": "conference",
+      "url": "https://aclanthology.org/2026.emnlp-main.67/",
+      "doi": null,
+      "arxiv_id": null,
+      "category": "methods",
+      "subcategory": "citations",
+      "summary_en": "Tracks how later NLP papers support, extend, qualify or refute earlier scientific claims.",
+      "summary_zh": "追踪后续 NLP 论文如何支持、拓展、限定或反驳前人的科学论断。",
+      "source_urls": [
+        "https://aclanthology.org/2026.emnlp-main.67/"
+      ],
+      "verification_note": "ACL Anthology abstract and linked author repository checked. Their dataset counts differ; no dataset size is asserted here.",
+      "code_url": "https://github.com/UKPLab/emnlp2026-claim-flow",
+      "data_url": null,
+      "id": "p-claimflow-tracing-the-evolution-of-scientific-cl-f53233",
+      "verified_on": "2026-12-02",
+      "tags": [
+        "methods",
+        "citations",
+        "evidence"
+      ],
+      "section": "evidence"
+    },
+    {
+      "title": "Diagnosing the limits of large language models for structured scientific evidence extraction",
+      "year": 2026,
+      "venue": "International Journal on Digital Libraries",
+      "publication_type": "journal",
+      "url": "https://doi.org/10.1007/s00799-026-00449-9",
+      "doi": "10.1007/s00799-026-00449-9",
+      "arxiv_id": null,
+      "category": "methods",
+      "subcategory": "extraction",
+      "summary_en": "Tests extraction across five domains and shows how errors in linking fields can propagate into downstream aggregate results.",
+      "summary_zh": "在五个领域检验结构化证据提取，分析字段关联错误如何传递到后续汇总结果。",
+      "source_urls": [
+        "https://doi.org/10.1007/s00799-026-00449-9"
+      ],
+      "verification_note": "Title, bibliographic information and summary checked against the primary abstract or publisher page; this is not a replication of the study.",
+      "code_url": "https://github.com/zhiyintan/llm-scientific-evidence-extraction",
+      "data_url": "https://github.com/zhiyintan/llm-scientific-evidence-extraction",
+      "id": "p-diagnosing-the-limits-of-large-language-models-f-82a588",
+      "verified_on": "2026-12-02",
+      "tags": [
+        "methods",
+        "extraction",
+        "evidence"
+      ],
+      "section": "evidence"
+    },
+    {
+      "title": "Data, measurement and empirical methods in the science of science",
+      "year": 2023,
+      "venue": "Nature Human Behaviour",
+      "publication_type": "review",
+      "url": "https://www.nature.com/articles/s41562-023-01562-4",
+      "doi": "10.1038/s41562-023-01562-4",
+      "arxiv_id": null,
+      "category": "foundations",
+      "subcategory": "overviews",
+      "summary_en": "Explains the purposes and limits of major datasets, measures and empirical designs used to study science.",
+      "summary_zh": "讨论科学学常用数据、测度与实证设计的用途和局限，适合作为研究设计的入门读物。",
+      "source_urls": [
+        "https://www.nature.com/articles/s41562-023-01562-4"
+      ],
+      "verification_note": "Title, bibliographic information and summary checked against the primary abstract or publisher page; this is not a replication of the study.",
+      "code_url": null,
+      "data_url": null,
+      "id": "p-data-measurement-and-empirical-methods-in-the-sc-b75e90",
+      "verified_on": "2026-12-02",
+      "tags": [
+        "foundations",
+        "overviews"
+      ],
+      "section": "foundations"
+    },
+    {
+      "title": "Bibliometrics: The Leiden Manifesto for research metrics",
+      "year": 2015,
+      "venue": "Nature",
+      "publication_type": "perspective",
+      "url": "https://doi.org/10.1038/520429a",
+      "doi": "10.1038/520429a",
+      "arxiv_id": null,
+      "category": "foundations",
+      "subcategory": "measurement",
+      "summary_en": "Sets out principles for using research metrics alongside expert judgement and disciplinary context.",
+      "summary_zh": "提出科研指标的使用原则，强调专家判断、学科差异和评价情境。",
+      "source_urls": [
+        "https://doi.org/10.1038/520429a"
+      ],
+      "verification_note": "Title, bibliographic information and summary checked against the primary abstract or publisher page; this is not a replication of the study.",
+      "code_url": null,
+      "data_url": null,
+      "id": "p-bibliometrics-the-leiden-manifesto-for-research-a1c33b",
+      "verified_on": "2026-12-02",
+      "tags": [
+        "foundations",
+        "measurement"
+      ],
+      "section": "foundations"
+    },
+    {
+      "title": "Atypical combinations and scientific impact",
+      "year": 2013,
+      "venue": "Science",
+      "publication_type": "journal",
+      "url": "https://doi.org/10.1126/science.1240474",
+      "doi": "10.1126/science.1240474",
+      "arxiv_id": null,
+      "category": "foundations",
+      "subcategory": "measurement",
+      "summary_en": "Relates unusual combinations of cited journals to later citation impact, providing an influential operational measure of novelty.",
+      "summary_zh": "考察参考文献中非常规期刊组合与后续引文影响的关系，是新颖性量化的重要起点。",
+      "source_urls": [
+        "https://www.kellogg.northwestern.edu/faculty/uzzi/htm/papers/Science-2013-Uzzi-468-72.pdf"
+      ],
+      "verification_note": "Title, bibliographic information and summary checked against the primary abstract or publisher page; this is not a replication of the study.",
+      "code_url": null,
+      "data_url": null,
+      "id": "p-atypical-combinations-and-scientific-impact-8a06bd",
+      "verified_on": "2026-12-02",
+      "tags": [
+        "foundations",
+        "measurement"
+      ],
+      "section": "foundations"
+    },
+    {
+      "title": "Large teams develop and small teams disrupt science and technology",
+      "year": 2019,
+      "venue": "Nature",
+      "publication_type": "journal",
+      "url": "https://www.nature.com/articles/s41586-019-0941-9",
+      "doi": "10.1038/s41586-019-0941-9",
+      "arxiv_id": null,
+      "category": "foundations",
+      "subcategory": "measurement",
+      "summary_en": "Links team size to citation-based disruption across papers, patents and software; the measure captures a particular network pattern.",
+      "summary_zh": "分析团队规模与引文网络颠覆性的关系；这里的颠覆性具有特定的网络测度含义。",
+      "source_urls": [
+        "https://www.nature.com/articles/s41586-019-0941-9"
+      ],
+      "verification_note": "Title, bibliographic information and summary checked against the primary abstract or publisher page; this is not a replication of the study.",
+      "code_url": null,
+      "data_url": null,
+      "id": "p-large-teams-develop-and-small-teams-disrupt-scie-064d25",
+      "verified_on": "2026-12-02",
+      "tags": [
+        "foundations",
+        "measurement"
+      ],
+      "section": "foundations"
+    },
+    {
+      "title": "Papers and patents are becoming less disruptive over time",
+      "year": 2023,
+      "venue": "Nature",
+      "publication_type": "journal",
+      "url": "https://www.nature.com/articles/s41586-022-05543-x",
+      "doi": "10.1038/s41586-022-05543-x",
+      "arxiv_id": null,
+      "category": "foundations",
+      "subcategory": "measurement",
+      "summary_en": "Reports declining citation-based disruption over time; read together with methodological work on citation inflation and metric validity.",
+      "summary_zh": "报告引文网络颠覆性随时间下降的趋势，宜结合引文膨胀和指标有效性的后续讨论阅读。",
+      "source_urls": [
+        "https://www.nature.com/articles/s41586-022-05543-x"
+      ],
+      "verification_note": "Title, bibliographic information and summary checked against the primary abstract or publisher page; this is not a replication of the study.",
+      "code_url": null,
+      "data_url": null,
+      "id": "p-papers-and-patents-are-becoming-less-disruptive-5a21e0",
+      "verified_on": "2026-12-02",
+      "tags": [
+        "foundations",
+        "measurement"
+      ],
+      "section": "foundations"
+    },
+    {
+      "title": "The disruption index is biased by citation inflation",
+      "year": 2024,
+      "venue": "Quantitative Science Studies",
+      "publication_type": "journal",
+      "url": "https://doi.org/10.1162/qss_a_00333",
+      "doi": "10.1162/qss_a_00333",
+      "arxiv_id": null,
+      "category": "foundations",
+      "subcategory": "measurement",
+      "summary_en": "Examines how growing reference lists can bias the disruption index and complicate comparisons across time.",
+      "summary_zh": "分析参考文献增长如何影响颠覆性指数，指出跨时期比较中的测量偏差。",
+      "source_urls": [
+        "https://escholarship.org/uc/item/4122c80m"
+      ],
+      "verification_note": "Title, bibliographic information and summary checked against the primary abstract or publisher page; this is not a replication of the study.",
+      "code_url": null,
+      "data_url": null,
+      "id": "p-the-disruption-index-is-biased-by-citation-infla-25323a",
+      "verified_on": "2026-12-02",
+      "tags": [
+        "foundations",
+        "measurement"
+      ],
+      "section": "foundations"
+    },
+    {
+      "title": "Diversity in citations to a single study: A citation context network analysis of how evidence from a prospective cohort study was cited",
+      "year": 2021,
+      "venue": "Quantitative Science Studies",
+      "publication_type": "journal",
+      "url": "https://doi.org/10.1162/qss_a_00154",
+      "doi": "10.1162/qss_a_00154",
+      "arxiv_id": null,
+      "category": "foundations",
+      "subcategory": "measurement",
+      "summary_en": "Shows how different communities cite different findings from the same paper, motivating analysis beyond citation counts.",
+      "summary_zh": "展示不同群体如何引用同一篇论文中的不同发现，说明理解科学影响需要进一步阅读引文语境。",
+      "source_urls": [
+        "https://www.research.ed.ac.uk/en/publications/diversity-in-citations-to-a-single-study-a-citation-context-netwo/"
+      ],
+      "verification_note": "Title, bibliographic information and summary checked against the primary abstract or publisher page; this is not a replication of the study.",
+      "code_url": null,
+      "data_url": null,
+      "id": "p-diversity-in-citations-to-a-single-study-a-citat-f7aa94",
+      "verified_on": "2026-12-02",
+      "tags": [
+        "foundations",
+        "measurement"
+      ],
+      "section": "foundations"
+    },
+    {
+      "title": "Human-AI Collaboration in Science at Scale: A Global Large-scale Randomized Field Experiment",
+      "year": 2026,
+      "venue": "arXiv",
+      "publication_type": "preprint",
+      "url": "https://arxiv.org/abs/2605.24180",
+      "doi": null,
+      "arxiv_id": "2605.24180",
+      "category": "impact",
+      "subcategory": "publishing",
+      "summary_en": "A global randomized experiment finds that offering AI-generated manuscript feedback increases revisions and later AI use, with larger responses among early-career authors and those outside English-dominant research regions.",
+      "summary_zh": "通过全球随机实地实验发现，向作者提供 AI 生成的稿件反馈会增加修订及后续 AI 使用，职业生涯早期及非英语主导地区作者的反应更明显。",
+      "source_urls": [
+        "https://arxiv.org/abs/2605.24180",
+        "https://bingluwang.com/",
+        "https://journals.aom.org/doi/10.5465/AMPROC.2026.21478abstract"
+      ],
+      "verification_note": "Primary arXiv abstract and lead author website checked. The AOM 2026 proceedings entry is an abstract-only version of the same study with different sample descriptions; retained as one entry pointing to the full preprint, without mixing sample counts across versions. Distinct from the ICLR 2025 reviewer-feedback intervention in Nature Machine Intelligence.",
+      "code_url": null,
+      "data_url": null,
+      "verified_on": "2026-12-02",
+      "tags": [
+        "impact",
+        "publishing",
+        "randomized-trial",
+        "feedback",
+        "inequality",
+        "peer-review"
+      ],
+      "section": "peer-review",
+      "id": "p-human-ai-collaboration-in-science-at-scale-a-glo-39276c"
+    },
+    {
+      "title": "AI-assisted teams outperform AI-led teams but not human-only teams in assessing research reproducibility in quantitative social science",
+      "year": 2026,
+      "venue": "PNAS",
+      "publication_type": "journal",
+      "url": "https://doi.org/10.1073/pnas.2524747123",
+      "doi": "10.1073/pnas.2524747123",
+      "arxiv_id": null,
+      "category": "impact",
+      "subcategory": "productivity",
+      "summary_en": "Randomizes researchers into human-only, AI-assisted and AI-led teams to reproduce published results; AI-assisted teams show no overall advantage over human-only teams, while AI-led teams perform worse under the tested protocol.",
+      "summary_zh": "随机分配研究者以纯人工、AI 辅助或 AI 主导方式复核已发表研究；在该实验设置下，AI 辅助组整体表现未优于纯人工组，AI 主导组表现较弱。",
+      "source_urls": [
+        "https://doi.org/10.1073/pnas.2524747123",
+        "https://pubmed.ncbi.nlm.nih.gov/42207915/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13367822/",
+        "https://github.com/I4Replication/AI-Games"
+      ],
+      "verification_note": "Publisher article and PubMed metadata checked; 288 researchers, 103 teams, 2024 study sessions. July 2026 correction (10.1073/pnas.2621051123) was read and only corrects three authors' affiliations, not findings. The AI-led arm had a restrictive protocol and is not a claim about all present-day autonomous agents.",
+      "code_url": "https://github.com/I4Replication/AI-Games",
+      "data_url": "https://osf.io/sz2g8/",
+      "verified_on": "2026-12-02",
+      "tags": [
+        "impact",
+        "productivity",
+        "randomized-trial",
+        "reproducibility",
+        "quality"
+      ],
+      "section": "quality",
+      "id": "p-ai-assisted-teams-outperform-ai-led-teams-but-no-faddf0"
+    }
+  ]
+}
