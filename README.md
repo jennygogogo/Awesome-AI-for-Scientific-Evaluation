@@ -9,9 +9,9 @@
 
 **English** · [简体中文](README.zh-CN.md)
 
-[![Publications](https://img.shields.io/badge/Publications-76-4338ca)](#contents)
+[![Publications](https://img.shields.io/badge/Publications-79-4338ca)](#contents)
 [![Resources](https://img.shields.io/badge/Resources-15-0f766e)](#resources)
-[![Updated](https://img.shields.io/badge/Updated-2026--12--03-475569)](#updates)
+[![Updated](https://img.shields.io/badge/Updated-2026--12--08-475569)](#updates)
 [![Contributions welcome](https://img.shields.io/badge/Contributions-welcome-16a34a)](#contributing)
 
 </div>
@@ -30,7 +30,7 @@ This repository collects studies, datasets and tools for these tasks, covering q
 <a id="updates"></a>
 ## Updates
 
-- **2026-12-03** — **76 publications** and **15 resource entries**.
+- **2026-12-08** — **79 publications** and **15 resource entries**.
 
 <a id="contents"></a>
 ## Contents
@@ -38,9 +38,9 @@ This repository collects studies, datasets and tools for these tasks, covering q
 | Research area | Publications |
 | --- | ---: |
 | [Research quality, impact and replicability](#quality) | 16 |
-| [Novelty, originality and scientific contribution](#novelty) | 12 |
+| [Novelty, originality and scientific contribution](#novelty) | 13 |
 | [Peer review and scientific feedback](#peer-review) | 15 |
-| [Scientific claims, evidence and citation context](#evidence) | 10 |
+| [Scientific claims, evidence and citation context](#evidence) | 12 |
 | [Bias, reliability and robustness](#reliability) | 12 |
 | [Evaluation datasets and benchmarks](#benchmarks) | 4 |
 | [Foundations of research evaluation](#foundations) | 7 |
@@ -104,6 +104,7 @@ Methods for measuring semantic and combinatorial novelty, and for judging how re
 | <a id="p-novbench-evaluating-large-language-models-on-aca-a2a1a1"></a>[NovBench: Evaluating Large Language Models on Academic Paper Novelty Assessment](https://aclanthology.org/2026.findings-acl.1607/)<br>[Code](https://github.com/njust-winchy/llm4novelty) | Findings of ACL · 2026 | Evaluates novelty explanations against expert reviews using 1,684 paper–review pairs and four assessment dimensions. |
 | <a id="p-old-ideas-novel-problems-the-instability-of-llm-0ba53e"></a>[Old Ideas, Novel Problems: The Instability of LLM-Based Novelty Evaluation](https://arxiv.org/abs/2610.02022)<br>[Code](https://github.com/allenai/novelty-eval) · [Data](https://huggingface.co/datasets/allenai/novelty-judge-bench) | arXiv · 2026<br>Preprint / working paper | Shows how prompts, retrieval and evaluation format alter novelty judgments, using reviewer-derived labels and a separate, weakly labeled set of generated ideas. |
 | <a id="p-on-the-limits-of-llm-as-judge-for-scientific-nov-0360bc"></a>[On the Limits of LLM-as-Judge for Scientific Novelty Assessment](https://arxiv.org/abs/2606.12071) | arXiv · 2026<br>Preprint / working paper | Uses RQ-Bench to compare model and expert judgments of research questions, exposing divergent novelty preferences. |
+| <a id="p-think-probe-respond-emnlp-2026-574"></a>[Think-Probe-Respond: Improving Large Language Models as Judges of Research Idea Novelty](https://aclanthology.org/2026.findings-emnlp.574/) | Findings of EMNLP · 2026 | On RINoBench, probes model hidden states to reduce the tendency toward middle novelty scores and improve agreement with human annotations. |
 
 [Back to contents](#contents)
 
@@ -145,6 +146,8 @@ Identifying scientific claims, checking their evidence, detecting errors and int
 | <a id="p-scifact-open-towards-open-domain-scientific-clai-87943a"></a>[SciFact-Open: Towards open-domain scientific claim verification](https://aclanthology.org/2022.findings-emnlp.347/)<br>[Code &amp; data](https://github.com/dwadden/scifact-open) | Findings of EMNLP · 2022 | Tests scientific claim verification against 500,000 abstracts, exposing retrieval and generalization problems hidden by smaller evidence collections. |
 | <a id="p-can-ai-validate-science-benchmarking-llms-on-cla-442d60"></a>[Can AI Validate Science? Benchmarking LLMs on Claim →Evidence Reasoning in AI Papers](https://aclanthology.org/2025.ijcnlp-long.127/) | IJCNLP–AACL · 2025 | Introduces CLAIM-BENCH to test whether models can identify scientific claims and connect them to supporting evidence distributed across a paper. |
 | <a id="p-claimcheck-how-grounded-are-llm-critiques-of-sci-4d4bac"></a>[CLAIMCHECK: How Grounded are LLM Critiques of Scientific Papers?](https://aclanthology.org/2025.findings-emnlp.1185/) | Findings of EMNLP · 2025 | Links expert-annotated review weaknesses to the claims they challenge, testing whether model criticism is grounded in the paper. |
+| <a id="p-auditing-ai-peer-reviewers-2611-17052"></a>[Auditing AI peer reviewers: a benchmark on real scientific papers](https://arxiv.org/abs/2611.17052)<br>[Code &amp; data](https://github.com/inigozubeldia/skepthical-benchmark) | arXiv · 2026<br>Preprint / working paper | Tests 12 AI reviewing configurations on 357 deliberately injected errors and clean copies of 30 astrophysics and ML papers, separating error detection from false alarms. |
+| <a id="p-can-llms-reliably-identify-causal-conclusions-emnlp-2026-597"></a>[Can LLMs Reliably Identify Causal Conclusions in Scientific Literature? A Multidisciplinary Evaluation](https://aclanthology.org/2026.findings-emnlp.597/)<br>[Code &amp; data](https://github.com/kosue153/Identify_Causal_Conclusion) | Findings of EMNLP · 2026 | Evaluates eight LLMs on 1,000 manually annotated abstracts from 20 disciplines, finding a tendency to overidentify causal conclusions and substantial variation across fields. |
 | <a id="p-claimflow-tracing-the-evolution-of-scientific-cl-f53233"></a>[ClaimFlow: Tracing the Evolution of Scientific Claims in NLP](https://aclanthology.org/2026.emnlp-main.67/)<br>[Code](https://github.com/UKPLab/emnlp2026-claim-flow) | EMNLP · 2026 | Tracks how later NLP papers support, extend, qualify or refute earlier scientific claims. |
 | <a id="p-diagnosing-the-limits-of-large-language-models-f-82a588"></a>[Diagnosing the limits of large language models for structured scientific evidence extraction](https://doi.org/10.1007/s00799-026-00449-9)<br>[Code &amp; data](https://github.com/zhiyintan/llm-scientific-evidence-extraction) | International Journal on Digital Libraries · 2026 | Tests extraction across five domains and shows how errors in linking fields can propagate into downstream aggregate results. |
 | <a id="p-large-language-models-for-citation-function-clas-e18b76"></a>[Large Language Models for Citation Function Classification](https://aclanthology.org/2026.lrec-1.191/) | LREC · 2026 | Compares prompting and fine-tuning for citation-function classification and introduces the AC3 annotation scheme. |

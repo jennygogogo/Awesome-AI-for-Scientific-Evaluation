@@ -9,9 +9,9 @@
 
 [English](README.md) · **简体中文**
 
-[![Publications](https://img.shields.io/badge/Publications-76-4338ca)](#contents)
+[![Publications](https://img.shields.io/badge/Publications-79-4338ca)](#contents)
 [![Resources](https://img.shields.io/badge/Resources-15-0f766e)](#resources)
-[![Updated](https://img.shields.io/badge/Updated-2026--12--03-475569)](#updates)
+[![Updated](https://img.shields.io/badge/Updated-2026--12--08-475569)](#updates)
 [![Contributions welcome](https://img.shields.io/badge/Contributions-welcome-16a34a)](#contributing)
 
 </div>
@@ -30,7 +30,7 @@
 <a id="updates"></a>
 ## 更新
 
-- **2026-12-03** — 收录 **76 篇文献**及 **15 个资源入口**。
+- **2026-12-08** — 收录 **79 篇文献**及 **15 个资源入口**。
 
 <a id="contents"></a>
 ## 目录
@@ -38,9 +38,9 @@
 | 主题 | 文献数 |
 | --- | ---: |
 | [研究质量、影响与可复现性](#quality) | 16 |
-| [新颖性、原创性与科学贡献](#novelty) | 12 |
+| [新颖性、原创性与科学贡献](#novelty) | 13 |
 | [同行评审与科研反馈](#peer-review) | 15 |
-| [科学论断、证据与引文语境](#evidence) | 10 |
+| [科学论断、证据与引文语境](#evidence) | 12 |
 | [偏见、可靠性与稳健性](#reliability) | 12 |
 | [评价数据集与评测基准](#benchmarks) | 4 |
 | [科研评价基础](#foundations) | 7 |
@@ -104,6 +104,7 @@ AI 对研究质量、引文影响、社会影响与研究结果可复现性的�
 | <a id="p-novbench-evaluating-large-language-models-on-aca-a2a1a1"></a>[NovBench: Evaluating Large Language Models on Academic Paper Novelty Assessment](https://aclanthology.org/2026.findings-acl.1607/)<br>[代码](https://github.com/njust-winchy/llm4novelty) | Findings of ACL · 2026 | 以 1,684 组论文—评审对为基础，从四个维度评价模型生成的新颖性意见。 |
 | <a id="p-old-ideas-novel-problems-the-instability-of-llm-0ba53e"></a>[Old Ideas, Novel Problems: The Instability of LLM-Based Novelty Evaluation](https://arxiv.org/abs/2610.02022)<br>[代码](https://github.com/allenai/novelty-eval) · [数据](https://huggingface.co/datasets/allenai/novelty-judge-bench) | arXiv · 2026<br>预印本 / 工作论文 | 检验提示、检索与评价形式如何改变新颖性判断，分别使用从评审提取的标签和带弱标签的生成想法进行比较。 |
 | <a id="p-on-the-limits-of-llm-as-judge-for-scientific-nov-0360bc"></a>[On the Limits of LLM-as-Judge for Scientific Novelty Assessment](https://arxiv.org/abs/2606.12071) | arXiv · 2026<br>预印本 / 工作论文 | 通过 RQ-Bench 比较模型与专家对研究问题的判断，揭示两者在新颖性偏好上的分歧。 |
+| <a id="p-think-probe-respond-emnlp-2026-574"></a>[Think-Probe-Respond: Improving Large Language Models as Judges of Research Idea Novelty](https://aclanthology.org/2026.findings-emnlp.574/) | Findings of EMNLP · 2026 | 在 RINoBench 上利用模型隐状态探针缓解新颖性评分偏向中间等级的问题，提升与人工标注的一致性。 |
 
 [返回目录](#contents)
 
@@ -145,6 +146,8 @@ AI 对研究质量、引文影响、社会影响与研究结果可复现性的�
 | <a id="p-scifact-open-towards-open-domain-scientific-clai-87943a"></a>[SciFact-Open: Towards open-domain scientific claim verification](https://aclanthology.org/2022.findings-emnlp.347/)<br>[代码与数据](https://github.com/dwadden/scifact-open) | Findings of EMNLP · 2022 | 在 50 万篇摘要中检验科学论断核查，揭示小规模证据库难以呈现的检索与泛化问题。 |
 | <a id="p-can-ai-validate-science-benchmarking-llms-on-cla-442d60"></a>[Can AI Validate Science? Benchmarking LLMs on Claim →Evidence Reasoning in AI Papers](https://aclanthology.org/2025.ijcnlp-long.127/) | IJCNLP–AACL · 2025 | 提出 CLAIM-BENCH，检验模型能否识别论文中的科学论断，并将其与分散在全文中的支持证据对应起来。 |
 | <a id="p-claimcheck-how-grounded-are-llm-critiques-of-sci-4d4bac"></a>[CLAIMCHECK: How Grounded are LLM Critiques of Scientific Papers?](https://aclanthology.org/2025.findings-emnlp.1185/) | Findings of EMNLP · 2025 | 将专家标注的评审缺陷与所质疑的论文主张关联，检验模型批评是否有论文证据支撑。 |
+| <a id="p-auditing-ai-peer-reviewers-2611-17052"></a>[Auditing AI peer reviewers: a benchmark on real scientific papers](https://arxiv.org/abs/2611.17052)<br>[代码与数据](https://github.com/inigozubeldia/skepthical-benchmark) | arXiv · 2026<br>预印本 / 工作论文 | 在30篇天体物理与机器学习论文中植入357处错误，并利用未修改版本比较12种AI评审配置的错误检出与误报表现。 |
+| <a id="p-can-llms-reliably-identify-causal-conclusions-emnlp-2026-597"></a>[Can LLMs Reliably Identify Causal Conclusions in Scientific Literature? A Multidisciplinary Evaluation](https://aclanthology.org/2026.findings-emnlp.597/)<br>[代码与数据](https://github.com/kosue153/Identify_Causal_Conclusion) | Findings of EMNLP · 2026 | 以20个学科的1,000篇人工标注摘要评测8个LLM，发现模型倾向于过度识别因果结论，且表现存在学科差异。 |
 | <a id="p-claimflow-tracing-the-evolution-of-scientific-cl-f53233"></a>[ClaimFlow: Tracing the Evolution of Scientific Claims in NLP](https://aclanthology.org/2026.emnlp-main.67/)<br>[代码](https://github.com/UKPLab/emnlp2026-claim-flow) | EMNLP · 2026 | 追踪后续 NLP 论文如何支持、拓展、限定或反驳前人的科学论断。 |
 | <a id="p-diagnosing-the-limits-of-large-language-models-f-82a588"></a>[Diagnosing the limits of large language models for structured scientific evidence extraction](https://doi.org/10.1007/s00799-026-00449-9)<br>[代码与数据](https://github.com/zhiyintan/llm-scientific-evidence-extraction) | International Journal on Digital Libraries · 2026 | 在五个领域检验结构化证据提取，分析字段关联错误如何传递到后续汇总结果。 |
 | <a id="p-large-language-models-for-citation-function-clas-e18b76"></a>[Large Language Models for Citation Function Classification](https://aclanthology.org/2026.lrec-1.191/) | LREC · 2026 | 比较提示与微调在引文功能分类中的表现，并提出细分评价立场的 AC3 标注体系。 |
