@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-08",
+  "updated": "2026-12-11",
   "scope": "The collection covers AI methods and empirical studies for understanding scientific content and assessing research contributions, with selected foundations of research measurement. The collection distinguishes research quality, novelty, disruption and citation impact. Published versions are preferred when available.",
   "counting": "Each study has one publication record per repository; reading-guide links and resource entries do not add to the publication count.",
   "source_catalogue": {
@@ -2139,6 +2139,35 @@
         "evidence",
         "benchmark"
       ]
+    },
+    {
+      "title": "HalluPeer: A Taxonomy-driven Benchmark for Detecting Hallucinations in Scientific Peer Reviews",
+      "venue": "Findings of EMNLP",
+      "doi": "10.18653/2026.findings-emnlp.1765",
+      "url": "https://aclanthology.org/2026.findings-emnlp.1765/",
+      "arxiv_id": "2609.03580",
+      "publication_type": "conference",
+      "category": "evaluation",
+      "subcategory": "reliability",
+      "id": "p-hallupeer-taxonomy-driven-benchmark-scientific-peer-reviews",
+      "summary_en": "Benchmarks paper-grounded review hallucination detection using controlled synthetic errors and independently annotated authentic reviews, exposing a recall–false-positive tradeoff.",
+      "summary_zh": "结合受控合成错误与独立人工标注的真实审稿意见，评测基于论文原文的评审幻觉检测，揭示召回率与误报率之间的权衡。",
+      "source_urls": [
+        "https://aclanthology.org/2026.findings-emnlp.1765/",
+        "https://aclanthology.org/2026.findings-emnlp.1765.pdf",
+        "https://arxiv.org/abs/2609.03580",
+        "https://github.com/Lin-TzuLing/HalluPeer"
+      ],
+      "verification_note": "Official proceedings October 2026, full paper sections 5.9, 8 and appendix G checked. Synthetic benchmark covers 12K papers/38K reviews; two experts independently of detector output annotated 1,161 authentic NeurIPS reviews, with only 20 positive cases. Fine-tuned Qwen3-32B recovered 20/20 with 22.1% false positive rate. Not overall review quality or general prevalence.",
+      "code_url": "https://github.com/Lin-TzuLing/HalluPeer",
+      "data_url": null,
+      "year": 2026,
+      "verified_on": "2026-12-11",
+      "tags": [
+        "evaluation",
+        "reliability"
+      ],
+      "section": "reliability"
     }
   ]
 }

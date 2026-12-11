@@ -9,9 +9,9 @@
 
 [English](README.md) · **简体中文**
 
-[![Publications](https://img.shields.io/badge/Publications-79-4338ca)](#contents)
+[![Publications](https://img.shields.io/badge/Publications-80-4338ca)](#contents)
 [![Resources](https://img.shields.io/badge/Resources-15-0f766e)](#resources)
-[![Updated](https://img.shields.io/badge/Updated-2026--12--08-475569)](#updates)
+[![Updated](https://img.shields.io/badge/Updated-2026--12--11-475569)](#updates)
 [![Contributions welcome](https://img.shields.io/badge/Contributions-welcome-16a34a)](#contributing)
 
 </div>
@@ -30,7 +30,7 @@
 <a id="updates"></a>
 ## 更新
 
-- **2026-12-08** — 收录 **79 篇文献**及 **15 个资源入口**。
+- **2026-12-11** — 收录 **80 篇文献**及 **15 个资源入口**。
 
 <a id="contents"></a>
 ## 目录
@@ -41,7 +41,7 @@
 | [新颖性、原创性与科学贡献](#novelty) | 13 |
 | [同行评审与科研反馈](#peer-review) | 15 |
 | [科学论断、证据与引文语境](#evidence) | 12 |
-| [偏见、可靠性与稳健性](#reliability) | 12 |
+| [偏见、可靠性与稳健性](#reliability) | 13 |
 | [评价数据集与评测基准](#benchmarks) | 4 |
 | [科研评价基础](#foundations) | 7 |
 
@@ -168,6 +168,7 @@ AI 对研究质量、引文影响、社会影响与研究结果可复现性的�
 | <a id="p-author-metadata-affects-large-language-model-sco-7f62d6"></a>[Author metadata affects Large Language Model scores in scientific peer review](https://link.springer.com/article/10.1007/s44163-026-02268-y)<br>[代码与数据](https://github.com/rospocher/contextual-bias-in-llm-manuscript-evaluation) | Discover Artificial Intelligence · 2026 | 固定 80 篇论文内容，改变作者身份、机构和引文履历，测量评分及候选名单的变化。 |
 | <a id="p-bias-and-reliability-of-ai-based-peer-review-a-c-53ed22"></a>[Bias and Reliability of AI-Based Peer Review: A Comparative Study of ChatGPT and Claude Evaluating Scientific Abstracts](https://link.springer.com/article/10.1007/s11606-026-10806-8) | Journal of General Internal Medicine · 2026 | 替换虚构作者身份并重复评价 50 篇医学摘要，检验身份效应和评分可重复性。 |
 | <a id="p-generative-ai-bias-against-scientific-novelty-a-0f1ee4"></a>[Generative AI bias against scientific novelty: a cautionary tale from a small-sample evaluation of research proposals](https://doi.org/10.1007/s11192-026-05792-x) | Scientometrics · 2026 | 比较 GPT-4o 对 139 份申请书的排序与专家评分、资助决定，发现分歧更多出现在专家认为较新颖的申请上。 |
+| <a id="p-hallupeer-taxonomy-driven-benchmark-scientific-peer-reviews"></a>[HalluPeer: A Taxonomy-driven Benchmark for Detecting Hallucinations in Scientific Peer Reviews](https://aclanthology.org/2026.findings-emnlp.1765/)<br>[代码](https://github.com/Lin-TzuLing/HalluPeer) | Findings of EMNLP · 2026 | 结合受控合成错误与独立人工标注的真实审稿意见，评测基于论文原文的评审幻觉检测，揭示召回率与误报率之间的权衡。 |
 | <a id="p-justice-in-judgment-unveiling-hidden-bias-in-llm-545414"></a>[Justice in Judgment: Unveiling (Hidden) Bias in LLM-assisted Peer Reviews](https://aclanthology.org/2026.findings-acl.14/) | Findings of ACL · 2026 | 保持论文内容不变、替换作者信息，检验机构、性别、资历与发表记录对评审的影响。 |
 | <a id="p-large-language-models-and-human-judgement-in-sci-414868"></a>[Large language models and human judgement in scientific peer review: evidence from over 1000 published economics papers](https://onlinelibrary.wiley.com/doi/abs/10.1111/ecca.70076) | Economica · 2026 | 通过经济学论文的预注册实验，研究模型间评分差异及作者声望、机构信息引发的偏见。 |
 | <a id="p-large-language-models-as-peer-reviewers-prompt-s-7baa99"></a>[Large Language Models as Peer Reviewers: Prompt Sensitivity and Model-Dependent Reproducibility](https://doi.org/10.1016/j.acra.2026.04.046) | Academic Radiology · 2026 | 在不同模型和提示下重复评审 15 篇放射学论文，区分决定的稳定性与批评是否有原文依据。 |

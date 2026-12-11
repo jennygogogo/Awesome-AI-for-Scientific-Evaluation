@@ -9,9 +9,9 @@
 
 **English** · [简体中文](README.zh-CN.md)
 
-[![Publications](https://img.shields.io/badge/Publications-79-4338ca)](#contents)
+[![Publications](https://img.shields.io/badge/Publications-80-4338ca)](#contents)
 [![Resources](https://img.shields.io/badge/Resources-15-0f766e)](#resources)
-[![Updated](https://img.shields.io/badge/Updated-2026--12--08-475569)](#updates)
+[![Updated](https://img.shields.io/badge/Updated-2026--12--11-475569)](#updates)
 [![Contributions welcome](https://img.shields.io/badge/Contributions-welcome-16a34a)](#contributing)
 
 </div>
@@ -30,7 +30,7 @@ This repository collects studies, datasets and tools for these tasks, covering q
 <a id="updates"></a>
 ## Updates
 
-- **2026-12-08** — **79 publications** and **15 resource entries**.
+- **2026-12-11** — **80 publications** and **15 resource entries**.
 
 <a id="contents"></a>
 ## Contents
@@ -41,7 +41,7 @@ This repository collects studies, datasets and tools for these tasks, covering q
 | [Novelty, originality and scientific contribution](#novelty) | 13 |
 | [Peer review and scientific feedback](#peer-review) | 15 |
 | [Scientific claims, evidence and citation context](#evidence) | 12 |
-| [Bias, reliability and robustness](#reliability) | 12 |
+| [Bias, reliability and robustness](#reliability) | 13 |
 | [Evaluation datasets and benchmarks](#benchmarks) | 4 |
 | [Foundations of research evaluation](#foundations) | 7 |
 
@@ -168,6 +168,7 @@ How assessments change with prompts, models, writing style, author information a
 | <a id="p-author-metadata-affects-large-language-model-sco-7f62d6"></a>[Author metadata affects Large Language Model scores in scientific peer review](https://link.springer.com/article/10.1007/s44163-026-02268-y)<br>[Code &amp; data](https://github.com/rospocher/contextual-bias-in-llm-manuscript-evaluation) | Discover Artificial Intelligence · 2026 | Holds 80 manuscripts fixed while varying author identities, institutions, and citation profiles to measure changes in scores and shortlists. |
 | <a id="p-bias-and-reliability-of-ai-based-peer-review-a-c-53ed22"></a>[Bias and Reliability of AI-Based Peer Review: A Comparative Study of ChatGPT and Claude Evaluating Scientific Abstracts](https://link.springer.com/article/10.1007/s11606-026-10806-8) | Journal of General Internal Medicine · 2026 | Varies fictional author identities and repeats ratings of 50 medical abstracts to examine identity effects and reproducibility. |
 | <a id="p-generative-ai-bias-against-scientific-novelty-a-0f1ee4"></a>[Generative AI bias against scientific novelty: a cautionary tale from a small-sample evaluation of research proposals](https://doi.org/10.1007/s11192-026-05792-x) | Scientometrics · 2026 | Compares GPT-4o rankings with expert scores and funding decisions for 139 proposals, finding that disagreement concentrates on proposals experts rate as more novel. |
+| <a id="p-hallupeer-taxonomy-driven-benchmark-scientific-peer-reviews"></a>[HalluPeer: A Taxonomy-driven Benchmark for Detecting Hallucinations in Scientific Peer Reviews](https://aclanthology.org/2026.findings-emnlp.1765/)<br>[Code](https://github.com/Lin-TzuLing/HalluPeer) | Findings of EMNLP · 2026 | Benchmarks paper-grounded review hallucination detection using controlled synthetic errors and independently annotated authentic reviews, exposing a recall–false-positive tradeoff. |
 | <a id="p-justice-in-judgment-unveiling-hidden-bias-in-llm-545414"></a>[Justice in Judgment: Unveiling (Hidden) Bias in LLM-assisted Peer Reviews](https://aclanthology.org/2026.findings-acl.14/) | Findings of ACL · 2026 | Changes author metadata while holding papers fixed to test affiliation, gender, seniority, and publication-history effects. |
 | <a id="p-large-language-models-and-human-judgement-in-sci-414868"></a>[Large language models and human judgement in scientific peer review: evidence from over 1000 published economics papers](https://onlinelibrary.wiley.com/doi/abs/10.1111/ecca.70076) | Economica · 2026 | Uses preregistered experiments on economics papers to study rating differences across models and biases from author prestige and affiliation. |
 | <a id="p-large-language-models-as-peer-reviewers-prompt-s-7baa99"></a>[Large Language Models as Peer Reviewers: Prompt Sensitivity and Model-Dependent Reproducibility](https://doi.org/10.1016/j.acra.2026.04.046) | Academic Radiology · 2026 | Repeats reviews of 15 radiology papers across models and prompts to distinguish decision stability from grounded critique. |
