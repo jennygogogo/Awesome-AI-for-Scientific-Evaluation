@@ -9,9 +9,9 @@
 
 [English](README.md) · **简体中文**
 
-[![Publications](https://img.shields.io/badge/Publications-80-4338ca)](#contents)
+[![Publications](https://img.shields.io/badge/Publications-81-4338ca)](#contents)
 [![Resources](https://img.shields.io/badge/Resources-15-0f766e)](#resources)
-[![Updated](https://img.shields.io/badge/Updated-2026--12--11-475569)](#updates)
+[![Updated](https://img.shields.io/badge/Updated-2026--12--15-475569)](#updates)
 [![Contributions welcome](https://img.shields.io/badge/Contributions-welcome-16a34a)](#contributing)
 
 </div>
@@ -30,7 +30,7 @@
 <a id="updates"></a>
 ## 更新
 
-- **2026-12-11** — 收录 **80 篇文献**及 **15 个资源入口**。
+- **2026-12-15** — 收录 **81 篇文献**及 **15 个资源入口**。
 
 <a id="contents"></a>
 ## 目录
@@ -38,7 +38,7 @@
 | 主题 | 文献数 |
 | --- | ---: |
 | [研究质量、影响与可复现性](#quality) | 16 |
-| [新颖性、原创性与科学贡献](#novelty) | 13 |
+| [新颖性、原创性与科学贡献](#novelty) | 14 |
 | [同行评审与科研反馈](#peer-review) | 15 |
 | [科学论断、证据与引文语境](#evidence) | 12 |
 | [偏见、可靠性与稳健性](#reliability) | 13 |
@@ -102,6 +102,7 @@ AI 对研究质量、引文影响、社会影响与研究结果可复现性的�
 | <a id="p-domain-agnostic-features-for-robust-novelty-asse-aca9a5"></a>[Domain agnostic features for robust novelty assessment of scientific publication](https://link.springer.com/article/10.1007/s11192-026-05687-x) | Scientometrics · 2026 | 利用词元损失模式和时间新旧标签研究三个 STEM 学科的论文新颖性，并检验改写后的稳定性。 |
 | <a id="p-is-this-idea-novel-an-automated-benchmark-for-ju-44777a"></a>[Is This Idea Novel? An Automated Benchmark for Judgment of Research Ideas](https://aclanthology.org/2026.lrec-1.370/)<br>[代码与数据](https://github.com/TimSchopf/RINoBench) | LREC · 2026 | 提出 RINoBench，将模型的新颖性评分及解释与 1,381 个研究想法的专家判断比较。 |
 | <a id="p-novbench-evaluating-large-language-models-on-aca-a2a1a1"></a>[NovBench: Evaluating Large Language Models on Academic Paper Novelty Assessment](https://aclanthology.org/2026.findings-acl.1607/)<br>[代码](https://github.com/njust-winchy/llm4novelty) | Findings of ACL · 2026 | 以 1,684 组论文—评审对为基础，从四个维度评价模型生成的新颖性意见。 |
+| <a id="p-novgauge-2609-11234"></a>[NovGauge: A Fine-Grained Benchmark for Diagnosing LLMs' Capability in Paper Novelty Assessment](https://arxiv.org/abs/2609.11234) | arXiv · 2026<br>预印本 / 工作论文 | 基于619组论文配对和50组多篇论文集合，评测18种LLM对任务、问题和方法重叠的判断，并区分标签正确与证据及理由可靠。 |
 | <a id="p-old-ideas-novel-problems-the-instability-of-llm-0ba53e"></a>[Old Ideas, Novel Problems: The Instability of LLM-Based Novelty Evaluation](https://arxiv.org/abs/2610.02022)<br>[代码](https://github.com/allenai/novelty-eval) · [数据](https://huggingface.co/datasets/allenai/novelty-judge-bench) | arXiv · 2026<br>预印本 / 工作论文 | 检验提示、检索与评价形式如何改变新颖性判断，分别使用从评审提取的标签和带弱标签的生成想法进行比较。 |
 | <a id="p-on-the-limits-of-llm-as-judge-for-scientific-nov-0360bc"></a>[On the Limits of LLM-as-Judge for Scientific Novelty Assessment](https://arxiv.org/abs/2606.12071) | arXiv · 2026<br>预印本 / 工作论文 | 通过 RQ-Bench 比较模型与专家对研究问题的判断，揭示两者在新颖性偏好上的分歧。 |
 | <a id="p-think-probe-respond-emnlp-2026-574"></a>[Think-Probe-Respond: Improving Large Language Models as Judges of Research Idea Novelty](https://aclanthology.org/2026.findings-emnlp.574/) | Findings of EMNLP · 2026 | 在 RINoBench 上利用模型隐状态探针缓解新颖性评分偏向中间等级的问题，提升与人工标注的一致性。 |

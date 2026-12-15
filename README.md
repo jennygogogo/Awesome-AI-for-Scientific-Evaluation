@@ -9,9 +9,9 @@
 
 **English** · [简体中文](README.zh-CN.md)
 
-[![Publications](https://img.shields.io/badge/Publications-80-4338ca)](#contents)
+[![Publications](https://img.shields.io/badge/Publications-81-4338ca)](#contents)
 [![Resources](https://img.shields.io/badge/Resources-15-0f766e)](#resources)
-[![Updated](https://img.shields.io/badge/Updated-2026--12--11-475569)](#updates)
+[![Updated](https://img.shields.io/badge/Updated-2026--12--15-475569)](#updates)
 [![Contributions welcome](https://img.shields.io/badge/Contributions-welcome-16a34a)](#contributing)
 
 </div>
@@ -30,7 +30,7 @@ This repository collects studies, datasets and tools for these tasks, covering q
 <a id="updates"></a>
 ## Updates
 
-- **2026-12-11** — **80 publications** and **15 resource entries**.
+- **2026-12-15** — **81 publications** and **15 resource entries**.
 
 <a id="contents"></a>
 ## Contents
@@ -38,7 +38,7 @@ This repository collects studies, datasets and tools for these tasks, covering q
 | Research area | Publications |
 | --- | ---: |
 | [Research quality, impact and replicability](#quality) | 16 |
-| [Novelty, originality and scientific contribution](#novelty) | 13 |
+| [Novelty, originality and scientific contribution](#novelty) | 14 |
 | [Peer review and scientific feedback](#peer-review) | 15 |
 | [Scientific claims, evidence and citation context](#evidence) | 12 |
 | [Bias, reliability and robustness](#reliability) | 13 |
@@ -102,6 +102,7 @@ Methods for measuring semantic and combinatorial novelty, and for judging how re
 | <a id="p-domain-agnostic-features-for-robust-novelty-asse-aca9a5"></a>[Domain agnostic features for robust novelty assessment of scientific publication](https://link.springer.com/article/10.1007/s11192-026-05687-x) | Scientometrics · 2026 | Uses token-loss patterns and temporal new-versus-old labels across three STEM fields, while testing robustness to paraphrasing. |
 | <a id="p-is-this-idea-novel-an-automated-benchmark-for-ju-44777a"></a>[Is This Idea Novel? An Automated Benchmark for Judgment of Research Ideas](https://aclanthology.org/2026.lrec-1.370/)<br>[Code &amp; data](https://github.com/TimSchopf/RINoBench) | LREC · 2026 | Introduces RINoBench to compare novelty scores and explanations with expert judgments of 1,381 research ideas. |
 | <a id="p-novbench-evaluating-large-language-models-on-aca-a2a1a1"></a>[NovBench: Evaluating Large Language Models on Academic Paper Novelty Assessment](https://aclanthology.org/2026.findings-acl.1607/)<br>[Code](https://github.com/njust-winchy/llm4novelty) | Findings of ACL · 2026 | Evaluates novelty explanations against expert reviews using 1,684 paper–review pairs and four assessment dimensions. |
+| <a id="p-novgauge-2609-11234"></a>[NovGauge: A Fine-Grained Benchmark for Diagnosing LLMs' Capability in Paper Novelty Assessment](https://arxiv.org/abs/2609.11234) | arXiv · 2026<br>Preprint / working paper | Tests 18 LLMs on task, problem and method overlap using 619 paper pairs and 50 multi-paper sets, distinguishing correct verdicts from faithful evidence and reasoning. |
 | <a id="p-old-ideas-novel-problems-the-instability-of-llm-0ba53e"></a>[Old Ideas, Novel Problems: The Instability of LLM-Based Novelty Evaluation](https://arxiv.org/abs/2610.02022)<br>[Code](https://github.com/allenai/novelty-eval) · [Data](https://huggingface.co/datasets/allenai/novelty-judge-bench) | arXiv · 2026<br>Preprint / working paper | Shows how prompts, retrieval and evaluation format alter novelty judgments, using reviewer-derived labels and a separate, weakly labeled set of generated ideas. |
 | <a id="p-on-the-limits-of-llm-as-judge-for-scientific-nov-0360bc"></a>[On the Limits of LLM-as-Judge for Scientific Novelty Assessment](https://arxiv.org/abs/2606.12071) | arXiv · 2026<br>Preprint / working paper | Uses RQ-Bench to compare model and expert judgments of research questions, exposing divergent novelty preferences. |
 | <a id="p-think-probe-respond-emnlp-2026-574"></a>[Think-Probe-Respond: Improving Large Language Models as Judges of Research Idea Novelty](https://aclanthology.org/2026.findings-emnlp.574/) | Findings of EMNLP · 2026 | On RINoBench, probes model hidden states to reduce the tendency toward middle novelty scores and improve agreement with human annotations. |

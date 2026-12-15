@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-11",
+  "updated": "2026-12-15",
   "scope": "The collection covers AI methods and empirical studies for understanding scientific content and assessing research contributions, with selected foundations of research measurement. The collection distinguishes research quality, novelty, disruption and citation impact. Published versions are preferred when available.",
   "counting": "Each study has one publication record per repository; reading-guide links and resource entries do not add to the publication count.",
   "source_catalogue": {
@@ -2168,6 +2168,34 @@
         "reliability"
       ],
       "section": "reliability"
+    },
+    {
+      "title": "NovGauge: A Fine-Grained Benchmark for Diagnosing LLMs' Capability in Paper Novelty Assessment",
+      "year": 2026,
+      "venue": "arXiv",
+      "publication_type": "preprint",
+      "url": "https://arxiv.org/abs/2609.11234",
+      "doi": null,
+      "arxiv_id": "2609.11234",
+      "category": "evaluation",
+      "subcategory": "novelty",
+      "id": "p-novgauge-2609-11234",
+      "summary_en": "Tests 18 LLMs on task, problem and method overlap using 619 paper pairs and 50 multi-paper sets, distinguishing correct verdicts from faithful evidence and reasoning.",
+      "summary_zh": "基于619组论文配对和50组多篇论文集合，评测18种LLM对任务、问题和方法重叠的判断，并区分标签正确与证据及理由可靠。",
+      "source_urls": [
+        "https://arxiv.org/abs/2609.11234",
+        "https://arxiv.org/html/2609.11234"
+      ],
+      "verification_note": "Original abstract and indexed manuscript sections 3, 6 and appendices D/E/K checked. Three PhD-level annotators verify reviewer-derived and survey-derived labels; negatives are cross-group proxies. Reason-evidence entailment uses LLM judges with a limited human validation. CS-only and no end-to-end retrieval validation; formal publication not confirmed.",
+      "code_url": null,
+      "data_url": null,
+      "verified_on": "2026-12-15",
+      "tags": [
+        "evaluation",
+        "novelty",
+        "reliability"
+      ],
+      "section": "novelty"
     }
   ]
 }
