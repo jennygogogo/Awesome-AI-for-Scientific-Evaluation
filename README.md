@@ -82,6 +82,7 @@ AI-based assessment of research quality, citation and societal impact, and the r
 | <a id="p-innovations-in-machine-assessment-of-replicabili-ca82d3"></a>[Innovations in machine assessment of replicability](https://osf.io/preprints/metaarxiv/bdmte_v1) | MetaArXiv · 2026<br>Preprint / working paper | Compares three automated approaches to replication assessment in SCORE, finding some alignment with human forecasts but little discrimination of replication outcomes. |
 | <a id="p-large-language-models-for-post-publication-peer-589827"></a>[Large language models for post-publication peer review: Evidence from expert recommendations and citation indicators](https://asistdl.onlinelibrary.wiley.com/doi/10.1002/asi.70139) | Journal of the Association for Information Science and Technology · 2026 | Tests expert-recommendation screening and finer ratings on H1 Connect, finding that coarse screening is easier than nuanced assessment. |
 | <a id="p-sciimpact-a-multi-dimensional-multi-field-benchm-0d81b1"></a>[SciImpact: A Multi-Dimensional, Multi-Field Benchmark for Scientific Impact Prediction](https://aclanthology.org/2026.findings-acl.1445/) | Findings of ACL · 2026 | Tests pairwise impact prediction across 19 fields using citation, award, patent, media, and research-artifact signals. |
+| [ReMynd](https://remyndai.com) | - | Local photographic memory for your Mac and your AI agents. |
 
 [Back to contents](#contents)
 
