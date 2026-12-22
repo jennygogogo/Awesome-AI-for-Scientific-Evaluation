@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-15",
+  "updated": "2026-12-22",
   "scope": "The collection covers AI methods and empirical studies for understanding scientific content and assessing research contributions, with selected foundations of research measurement. The collection distinguishes research quality, novelty, disruption and citation impact. Published versions are preferred when available.",
   "counting": "Each study has one publication record per repository; reading-guide links and resource entries do not add to the publication count.",
   "source_catalogue": {
@@ -388,11 +388,11 @@
     },
     {
       "title": "Harnessing Large Language Models for Scientific Novelty Detection",
-      "year": 2025,
-      "venue": "arXiv",
-      "publication_type": "preprint",
-      "url": "https://arxiv.org/abs/2505.24615",
-      "doi": null,
+      "year": 2026,
+      "venue": "ICANN",
+      "publication_type": "conference",
+      "url": "https://doi.org/10.1007/978-3-032-38410-2_39",
+      "doi": "10.1007/978-3-032-38410-2_39",
       "arxiv_id": "2505.24615",
       "category": "evaluation",
       "subcategory": "novelty",
@@ -400,13 +400,15 @@
       "summary_zh": "构建营销学和 NLP 新颖性数据集，探索按研究想法而非表面措辞检索相关工作。",
       "source_urls": [
         "https://arxiv.org/abs/2505.24615",
-        "https://github.com/SenticNet/novelty-detection"
+        "https://github.com/SenticNet/novelty-detection",
+        "https://link.springer.com/chapter/10.1007/978-3-032-38410-2_39",
+        "https://link.springer.com/book/10.1007/978-3-032-38410-2?page=3"
       ],
-      "verification_note": "arXiv abstract and submission metadata checked; no formal publication verified. Anonymous code URL omitted. On 2026-12-02, the public SenticNet implementation was verified against its title and README; it provides code and datasets, superseding the earlier omitted anonymous URL. No formal venue verified.",
+      "verification_note": "arXiv abstract and submission metadata checked; no formal publication verified. Anonymous code URL omitted. On 2026-12-02, the public SenticNet implementation was verified against its title and README; it provides code and datasets, superseding the earlier omitted anonymous URL. No formal venue verified. Update 2026-12-18: Springer proceedings chapter pp. 477–489, first online 17 September 2026; same authors, title, abstract, datasets and retrieval method as arXiv:2505.24615. Published full chapter listed, abstract publicly accessible; full text subscription restricted. Display year follows conference and online publication (volume copyright 2027).",
       "code_url": "https://github.com/SenticNet/novelty-detection",
       "data_url": "https://github.com/SenticNet/novelty-detection",
       "id": "p-harnessing-large-language-models-for-scientific-043582",
-      "verified_on": "2026-12-02",
+      "verified_on": "2026-12-18",
       "tags": [
         "evaluation",
         "novelty"
@@ -2196,6 +2198,65 @@
         "reliability"
       ],
       "section": "novelty"
+    },
+    {
+      "title": "Artificial intelligence for peer review",
+      "year": 2026,
+      "venue": "Nature Computational Science",
+      "publication_type": "perspective",
+      "url": "https://www.nature.com/articles/s43588-026-01085-8",
+      "doi": "10.1038/s43588-026-01085-8",
+      "arxiv_id": null,
+      "category": "impact",
+      "subcategory": "publishing",
+      "summary_en": "Synthesizes peer-review studies and publisher policies and proposes three levels of AI use, from automated checks to supervised analysis and human-led judgment.",
+      "summary_zh": "综合同行评审实证研究与出版政策，提出自动核查、人工监督下的分析辅助及人类主导判断三个层级。",
+      "source_urls": [
+        "https://www.nature.com/articles/s43588-026-01085-8",
+        "https://nlm-dir.github.io/AI-Peer-Review-tracker/"
+      ],
+      "verification_note": "Publisher Perspective dated 2026-12-15; indexed main text, evidence table, limitations and data-availability statement checked. Tracker includes 20 selected empirical studies as of 2026-10-02. Evidence synthesis and normative framework, not a prospective validation or a systematic pooled effect estimate.",
+      "code_url": null,
+      "data_url": "https://nlm-dir.github.io/AI-Peer-Review-tracker/",
+      "verified_on": "2026-12-18",
+      "id": "p-artificial-intelligence-for-peer-review-010858",
+      "tags": [
+        "impact",
+        "publishing",
+        "evaluation",
+        "peer-review"
+      ],
+      "section": "peer-review"
+    },
+    {
+      "title": "On the limits and opportunities of AI reviewers: Reviewing the reviews of Nature-family papers with 45 expert scientists",
+      "year": 2026,
+      "venue": "arXiv",
+      "publication_type": "preprint",
+      "url": "https://arxiv.org/abs/2605.20668",
+      "doi": null,
+      "arxiv_id": "2605.20668",
+      "category": "evaluation",
+      "subcategory": "peer-review",
+      "summary_en": "Uses 45 domain scientists to assess 2,960 criticisms of 82 Nature-family papers for correctness, importance and evidence, finding complementary strengths and recurring weaknesses in AI reviews.",
+      "summary_zh": "由 45 名领域专家对 82 篇 Nature 系列论文的 2,960 条评审意见进行正确性、重要性和证据充分性评价，揭示 AI 与人工评审的互补性及模型的重复性缺陷。",
+      "source_urls": [
+        "https://arxiv.org/abs/2605.20668",
+        "https://arxiv.org/html/2605.20668",
+        "https://doi.org/10.21203/rs.3.rs-10896922/v1",
+        "https://www.nature.com/articles/s43588-026-01085-8"
+      ],
+      "verification_note": "Primary arXiv HTML methods and results structure, abstract, EPFL Research Square record and published Perspective's discussion checked. Criticism-level expert annotation across three broad domains; selected already-published manuscripts with transparent peer review and available pre-review versions. AI review length capped; overlap includes model-based judging. Not validation of final accept/reject judgments; formal publication not confirmed.",
+      "code_url": null,
+      "data_url": null,
+      "verified_on": "2026-12-18",
+      "id": "p-on-the-limits-and-opportunities-of-ai-reviewers-20668",
+      "tags": [
+        "evaluation",
+        "peer-review",
+        "reliability"
+      ],
+      "section": "peer-review"
     }
   ]
 }

@@ -9,9 +9,9 @@
 
 **English** · [简体中文](README.zh-CN.md)
 
-[![Publications](https://img.shields.io/badge/Publications-81-4338ca)](#contents)
+[![Publications](https://img.shields.io/badge/Publications-83-4338ca)](#contents)
 [![Resources](https://img.shields.io/badge/Resources-15-0f766e)](#resources)
-[![Updated](https://img.shields.io/badge/Updated-2026--12--15-475569)](#updates)
+[![Updated](https://img.shields.io/badge/Updated-2026--12--22-475569)](#updates)
 [![Contributions welcome](https://img.shields.io/badge/Contributions-welcome-16a34a)](#contributing)
 
 </div>
@@ -30,7 +30,7 @@ This repository collects studies, datasets and tools for these tasks, covering q
 <a id="updates"></a>
 ## Updates
 
-- **2026-12-15** — **81 publications** and **15 resource entries**.
+- **2026-12-22** — **83 publications** and **15 resource entries**.
 
 <a id="contents"></a>
 ## Contents
@@ -39,7 +39,7 @@ This repository collects studies, datasets and tools for these tasks, covering q
 | --- | ---: |
 | [Research quality, impact and replicability](#quality) | 16 |
 | [Novelty, originality and scientific contribution](#novelty) | 14 |
-| [Peer review and scientific feedback](#peer-review) | 15 |
+| [Peer review and scientific feedback](#peer-review) | 17 |
 | [Scientific claims, evidence and citation context](#evidence) | 12 |
 | [Bias, reliability and robustness](#reliability) | 13 |
 | [Evaluation datasets and benchmarks](#benchmarks) | 4 |
@@ -97,9 +97,9 @@ Methods for measuring semantic and combinatorial novelty, and for judging how re
 | <a id="p-identify-novel-elements-of-knowledge-with-word-e-f7f2ce"></a>[Identify novel elements of knowledge with word embedding](https://doi.org/10.1371/journal.pone.0284567) | PLOS ONE · 2023 | Distinguishes new knowledge elements from new combinations, validating an embedding-based measure against novelty self-reports from 800 scientists. |
 | <a id="p-measuring-the-novelty-of-scientific-publications-d08a57"></a>[Measuring the novelty of scientific publications: A fastText and local outlier factor approach](https://doi.org/10.1016/j.joi.2023.101450) | Journal of Informetrics · 2023 | Combines title embeddings with local outlier detection and compares the resulting novelty scores with Faculty Opinions tags in a biomedical journal. |
 | <a id="p-evaluating-and-enhancing-large-language-models-f-3a8fb1"></a>[Evaluating and Enhancing Large Language Models for Novelty Assessment in Scholarly Publications](https://aclanthology.org/2025.aisd-main.5/) | AISD workshop · 2025 | Introduces SchNovel and retrieval-assisted assessment; its paper-pair labels assume the more recent paper is more novel. |
-| <a id="p-harnessing-large-language-models-for-scientific-043582"></a>[Harnessing Large Language Models for Scientific Novelty Detection](https://arxiv.org/abs/2505.24615)<br>[Code &amp; data](https://github.com/SenticNet/novelty-detection) | arXiv · 2025<br>Preprint / working paper | Builds marketing and NLP novelty datasets and studies retrieval that matches research ideas rather than surface wording. |
 | <a id="p-semnovel-a-new-approach-to-detecting-semantic-no-bc3406"></a>[SemNovel - A new approach to detecting semantic novelty of biomedical publications using embeddings of large language models](https://doi.org/10.1016/j.jbi.2025.104952) | Journal of Biomedical Informatics · 2025 | Measures distance from prior biomedical literature in an embedding space and examines its association with later citations and landmark discoveries. |
 | <a id="p-domain-agnostic-features-for-robust-novelty-asse-aca9a5"></a>[Domain agnostic features for robust novelty assessment of scientific publication](https://link.springer.com/article/10.1007/s11192-026-05687-x) | Scientometrics · 2026 | Uses token-loss patterns and temporal new-versus-old labels across three STEM fields, while testing robustness to paraphrasing. |
+| <a id="p-harnessing-large-language-models-for-scientific-043582"></a>[Harnessing Large Language Models for Scientific Novelty Detection](https://doi.org/10.1007/978-3-032-38410-2_39)<br>[Code &amp; data](https://github.com/SenticNet/novelty-detection) | ICANN · 2026 | Builds marketing and NLP novelty datasets and studies retrieval that matches research ideas rather than surface wording. |
 | <a id="p-is-this-idea-novel-an-automated-benchmark-for-ju-44777a"></a>[Is This Idea Novel? An Automated Benchmark for Judgment of Research Ideas](https://aclanthology.org/2026.lrec-1.370/)<br>[Code &amp; data](https://github.com/TimSchopf/RINoBench) | LREC · 2026 | Introduces RINoBench to compare novelty scores and explanations with expert judgments of 1,381 research ideas. |
 | <a id="p-novbench-evaluating-large-language-models-on-aca-a2a1a1"></a>[NovBench: Evaluating Large Language Models on Academic Paper Novelty Assessment](https://aclanthology.org/2026.findings-acl.1607/)<br>[Code](https://github.com/njust-winchy/llm4novelty) | Findings of ACL · 2026 | Evaluates novelty explanations against expert reviews using 1,684 paper–review pairs and four assessment dimensions. |
 | <a id="p-novgauge-2609-11234"></a>[NovGauge: A Fine-Grained Benchmark for Diagnosing LLMs' Capability in Paper Novelty Assessment](https://arxiv.org/abs/2609.11234) | arXiv · 2026<br>Preprint / working paper | Tests 18 LLMs on task, problem and method overlap using 619 paper pairs and 50 multi-paper sets, distinguishing correct verdicts from faithful evidence and reasoning. |
@@ -128,8 +128,10 @@ Systems for reviewing manuscripts and giving feedback, including studies of thei
 | <a id="p-revieweval-an-evaluation-framework-for-ai-genera-deaf5b"></a>[ReviewEval: An Evaluation Framework for AI-Generated Reviews](https://aclanthology.org/2025.findings-emnlp.1120/) | Findings of EMNLP · 2025 | Evaluates factuality, depth, usefulness, and guideline adherence, alongside an iterative review-generation agent. |
 | <a id="p-reviewrl-towards-automated-scientific-review-wit-76233d"></a>[ReviewRL: Towards Automated Scientific Review with RL](https://aclanthology.org/2025.emnlp-main.857/) | EMNLP · 2025 | Combines literature retrieval, supervised training, and reinforcement learning to improve review generation and rating consistency. |
 | <a id="p-a-large-scale-randomized-study-of-large-language-d79e8e"></a>[A large-scale randomized study of large language model feedback in peer review](https://www.nature.com/articles/s42256-026-01188-x)<br>[Code](https://github.com/zou-group/review_feedback_agent) · [Data](https://openreview.net/group?id=ICLR.cc/2025/Conference) | Nature Machine Intelligence · 2026 | Tests an agent that gives feedback to human reviewers during ICLR 2025, examining review quality and reviewer–author engagement. |
+| <a id="p-artificial-intelligence-for-peer-review-010858"></a>[Artificial intelligence for peer review](https://www.nature.com/articles/s43588-026-01085-8)<br>[Data](https://nlm-dir.github.io/AI-Peer-Review-tracker/) | Nature Computational Science · 2026<br>Perspective | Synthesizes peer-review studies and publisher policies and proposes three levels of AI use, from automated checks to supervised analysis and human-led judgment. |
 | <a id="p-can-ai-be-a-good-peer-reviewer-a-survey-of-peer-af9406"></a>[Can AI Be a Good Peer Reviewer? A Survey of Peer Review Process, Evaluation, and the Future](https://aclanthology.org/2026.acl-long.1504/) | ACL · 2026<br>Review | Reviews methods and evaluation designs across review generation, rebuttals, meta-reviews, and manuscript revision. |
 | <a id="p-human-ai-collaboration-in-science-at-scale-a-glo-39276c"></a>[Human-AI Collaboration in Science at Scale: A Global Large-scale Randomized Field Experiment](https://arxiv.org/abs/2605.24180) | arXiv · 2026<br>Preprint / working paper | A global randomized experiment finds that offering AI-generated manuscript feedback increases revisions and later AI use, with larger responses among early-career authors and those outside English-dominant research regions. |
+| <a id="p-on-the-limits-and-opportunities-of-ai-reviewers-20668"></a>[On the limits and opportunities of AI reviewers: Reviewing the reviews of Nature-family papers with 45 expert scientists](https://arxiv.org/abs/2605.20668) | arXiv · 2026<br>Preprint / working paper | Uses 45 domain scientists to assess 2,960 criticisms of 82 Nature-family papers for correctness, importance and evidence, finding complementary strengths and recurring weaknesses in AI reviews. |
 | <a id="p-reviewgrounder-improving-review-substantiveness-056b48"></a>[ReviewGrounder: Improving Review Substantiveness with Rubric-Guided, Tool-Integrated Agents](https://aclanthology.org/2026.acl-long.1477/)<br>[Code](https://github.com/EigenTom/ReviewGrounder) | ACL · 2026 | Introduces a rubric-based ReviewBench and a tool-using agent that grounds draft criticisms in paper-specific evidence. |
 
 [Back to contents](#contents)
